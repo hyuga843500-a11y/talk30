@@ -1,0 +1,155 @@
+# 言語|タグ|タグ名
+# 問題|正解|誤答|誤答|理由
+=en|be|be動詞と語順
+「彼女は忙しい」|She's busy.|She busy.|She does busy.|状態を言うときは be動詞 が必要。
+「彼らは日本人ではない」|They aren't Japanese.|They don't Japanese.|They no Japanese.|be動詞 の否定は be＋not。
+「あなたはここの出身？」|Are you from here?|Do you from here?|You from are here?|be動詞 の疑問文は be を前に出す。
+=en|question|疑問文
+「彼はどこに住んでる？」|Where does he live?|Where he lives?|Where does he lives?|does の後の動詞は原形。
+「それはどういう意味？」|What does it mean?|What it means?|What is it mean?|一般動詞の疑問文は do / does を使う。
+「なぜ笑ってるの？」|Why are you laughing?|Why you laughing?|Why do you laughing?|進行形の疑問文は be を主語の前へ。
+=en|present|現在形・三単現
+「彼は毎日コーヒーを飲む」|He drinks coffee every day.|He drink coffee every day.|He is drink coffee every day.|he / she / it には -s。
+「彼女は肉を食べない」|She doesn't eat meat.|She don't eat meat.|She isn't eat meat.|三人称単数の否定は doesn't＋原形。
+「今、電話中です」|I'm talking on the phone.|I talk on the phone now.|I talking on the phone.|今まさにしていることは be＋-ing。
+=en|request|依頼・注文
+レストランで丁寧に注文する|I'd like the soup, please.|I want soup.|Give me soup.|I'd like は誰にでも使える丁寧な言い方。
+「手伝ってもらえますか？」|Could you help me?|Could you to help me?|Could you helping me?|could の後は動詞の原形。
+「お会計をお願いします」|Can we get the check?|Can we getting the check?|Do we get the check?|Can we get ... が会計の定番。
+=en|can|can の使い分け
+「ここに座ってもいい？」|Can I sit here?|Can you sit here?|Do I sit here?|自分がしていいか聞くときは Can I。
+「傘を借りられますか？」|Can I borrow an umbrella?|Can I lend an umbrella?|Can you borrow me an umbrella?|借りる＝borrow、貸す＝lend。
+「彼は泳げない」|He can't swim.|He can't swims.|He doesn't can swim.|can の後は必ず原形。
+=en|article|a と the
+初めて話題に出す「1匹の犬を見た」|I saw a dog.|I saw dog.|I saw the dog.|初めて出す1つのものは a。
+「ドアを閉めて」（目の前のドア）|Close the door.|Close a door.|Close door.|どれか分かるものは the。
+「彼女は先生です」|She's a teacher.|She's teacher.|She's the teacher.|職業を紹介するときは a。
+=en|past|過去形
+「昨日パーティーに行った」|I went to a party yesterday.|I go to a party yesterday.|I was go to a party yesterday.|go の過去形は went。
+「朝ごはんを食べなかった」|I didn't eat breakfast.|I didn't ate breakfast.|I don't ate breakfast.|didn't の後は原形。
+「楽しかった？」|Did you have fun?|Did you had fun?|Were you have fun?|did の後は原形。
+=en|future|未来の表現
+前から決めていた予定「明日彼に会う予定」|I'm going to meet him tomorrow.|I meet him tomorrow.|I going to meet him tomorrow.|決めてある予定は be going to。
+その場で「私が払うよ」|I'll pay.|I pay.|I'm pay.|その場で決めたことは I'll。
+「今夜は何するの？」|What are you doing tonight?|What do you tonight?|What you doing tonight?|手配済みの予定は現在進行形でも言える。
+=en|preposition|前置詞・間接疑問
+「7時に会おう」|Let's meet at seven.|Let's meet in seven.|Let's meet on seven.|時刻は at。
+「月曜日に」|on Monday|in Monday|at Monday|曜日は on。
+「駅がどこか知ってる？」|Do you know where the station is?|Do you know where is the station?|Do you know the station is where?|文の中の疑問文は普通の語順。
+=en|countable|数・量の表現
+「これらはいくら？」|How much are these?|How much is these?|How many are these?|複数は are、値段は how much。
+「友達が少しいる」|I have a few friends.|I have a little friends.|I have a few friend.|数えられるものは a few＋複数形。
+「お水を少しください」|Can I have some water?|Can I have a water some?|Can I have many water?|水は数えられないので some。
+=en|reaction|相づち・応答
+友達「仕事が決まったんだ！」|Good for you!|That's too bad.|Same here.|良い知らせには Good for you!
+友達「風邪をひいちゃった」|Oh no, that's too bad.|Good for you!|That's hilarious!|良くない知らせには That's too bad.
+A: I don't like coffee. に「私も（好きじゃない）」|Me neither.|Me too.|So do I.|否定文への「私も」は Me neither。
+=en|gerund|動詞の -ing と to
+「料理を楽しんでいる」|I enjoy cooking.|I enjoy to cook.|I enjoy cook.|enjoy の後は -ing。
+「旅行にハマっている」|I'm into traveling.|I'm into travel to.|I into traveling.|be into＋名詞 / -ing。
+「行く価値がある」|It's worth going.|It's worth to go.|It's worth go.|worth の後は -ing。
+=en|would|would・丁寧表現
+「何か飲みたいです」|I'd like to drink something.|I'd like drink something.|I'd like drinking to something.|would like to＋原形。
+「窓を開けてもいい？」→OKの返事 Do you mind if I open the window?|Not at all.|Yes, I do.|Yes, please mind.|mind は「嫌がる」。OKなら Not at all。
+「コーヒーはいかが？」|Would you like some coffee?|Do you like some coffee?|Would you like drink some coffee?|勧めるときは Would you like。
+=en|perfect|現在完了
+「日本に行ったことある？」|Have you ever been to Japan?|Did you ever been to Japan?|Have you ever be to Japan?|経験は have＋過去分詞。
+「去年そこへ行った」|I went there last year.|I have gone there last year.|I have been there last year.|過去の時点があるときは過去形。
+「3年間ここに住んでいる」|I've lived here for three years.|I live here since three years.|I lived here for three years now.|今も続くことは現在完了＋for。
+=en|linking|音のつながり
+Check it out. は自然な速さでどう聞こえる？|チェキラウ|チェック イット アウト|チェクト アウト|子音＋母音がつながり、母音に挟まれた t はラ行に近づく。
+want to は会話でどう聞こえる？|ワナ|ウォント トゥー|ワンツ|want to → wanna。
+going to（未来）は会話でどう聞こえる？|ガナ|ゴーイング トゥ|ゴナイト|going to → gonna。
+=en|relative|後ろから説明する
+「英語を話す友達がいる」|I have a friend who speaks English.|I have a friend speaks English.|I have a speaks English friend.|人の説明は who＋動詞。
+「私たちが会った場所」|the place where we met|the place who we met|the we met place|場所の説明は where。
+「瓶を開けるためのもの」|a thing for opening bottles|a thing for open bottles|a thing to opening bottles|for の後は -ing。
+=en|modal|控えめな表現
+「後で雨が降るかも」|It might rain later.|It might rains later.|It might to rain later.|might の後は原形。
+友達に「試してみなよ」と勧める|You should try it.|You had better try it.|You should to try it.|had better は警告に聞こえる。
+「同意します」|I agree.|I'm agree.|I agreed you.|agree は動詞なので be は不要。
+=en|comparative|比較
+「こっちの方がいい」|This one is better.|This one is more better.|This one is gooder.|good の比較級は better。
+「思ったより安い」|It's cheaper than I thought.|It's cheap than I thought.|It's more cheap that I thought.|比較級＋than。
+「街で一番いいバー」|the best bar in town|the most good bar in town|best bar than town|最上級は the＋best。
+=en|conditional|もしもの表現
+「雨なら家にいよう」|If it rains, let's stay home.|If it will rain, let's stay home.|If it rained, let's stay home.|現実的な条件は If＋現在形。
+「お金があれば買うのに（ない）」|If I had money, I'd buy it.|If I have money, I'd bought it.|If I had money, I buy it.|現実と違う話は If＋過去形, would。
+「もっといられたらなあ」|I wish I could stay longer.|I wish I can stay longer.|I hope I could to stay longer.|wish の後は過去形。
+
+=zh|tones|声調の基本
+「高く平らに伸ばす」のは何声？|1声|2声|4声|1声は高く平ら（妈 mā）。
+「一気に下げる」のは何声？|4声|1声|3声|4声は一気に下げる（骂 mà）。
+你好 は実際どう読む？|2声＋3声|3声＋3声|4声＋3声|3声が続くと前が2声になる。
+=zh|negation|否定 不 と 没
+「お金がない」|我没有钱。|我不有钱。|我有不钱。|有 の否定は必ず 没有。
+「私はコーヒーを飲まない」|我不喝咖啡。|我没喝咖啡。|我喝不咖啡。|習慣・意志の否定は 不。
+「聞いてわからない」|我听不懂。|我不听懂。|我听懂不。|听＋不＋懂 の順。
+=zh|question|疑問文
+「あなたは日本人ですか？」|你是日本人吗？|吗你是日本人？|是你日本人吗？|語順はそのまま、文末に 吗。
+「トイレはどこ？」|厕所在哪儿？|哪儿是在厕所？|厕所在哪儿吗？|物＋在哪儿。疑問詞があれば 吗 は不要。
+「これは何？」|这是什么？|什么是这？|这是什么吗？|疑問詞は聞きたい位置にそのまま置く。
+=zh|number|数字と値段
+「2人」|两个人|二个人|二人个|量詞の前の2は 两。
+「105」|一百零五|一百五|一百五零|間の0は 零 と読む。一百五 は150。
+「これはいくら？」|这个多少钱？|多少这个钱？|这个几钱？|多少钱 で値段を聞く。
+=zh|modal|したい・できる
+「コーヒーを飲みたい」|我想喝咖啡。|我想咖啡喝。|我喝想咖啡。|想＋動詞＋目的語。
+「（習って）中国語が話せる」|我会说中文。|我可以说中文吗。|我会中文说。|習得した能力は 会。
+「写真を撮ってもいいですか？」|可以拍照吗？|会拍照吗？|想拍照吗？|許可は 可以。
+=zh|measure|量詞
+「お茶を1杯」|一杯茶|一个茶|一茶杯|飲み物は 杯。
+「ビールを2本」|两瓶啤酒|二瓶啤酒|两啤酒瓶|瓶に入った物は 瓶、2は 两。
+「この人」|这个人|这人个|个这人|这＋量詞＋名詞。
+=zh|le|了 の使い方
+「ご飯を食べた」|我吃饭了。|我饭吃。|我没吃饭了。|完了・変化は 了。
+「昨日行かなかった」|我昨天没去。|我昨天不去了。|我昨天没去了。|没 で否定したら 了 は付けない。
+「お腹がすいた（すいてきた）」|我饿了。|我没饿。|我饿吗。|変化を表す文末の 了。
+=zh|order|基本の語順
+「明日ご飯を食べに行く」|我明天去吃饭。|我去吃饭明天。|我吃饭去明天。|時間の言葉は動詞の前。
+「レストランで働いている」|我在餐厅工作。|我工作在餐厅。|在我餐厅工作。|在＋場所 は動詞の前。
+「一緒に行こう」|我们一起去吧。|我们去一起吧。|吧我们一起去。|一起 は動詞の前、吧 は文末。
+=zh|location|場所・方向
+「銀行の隣」|在银行旁边|在旁边银行|旁边在银行|場所＋旁边 の順。
+「右に行って」|往右走。|走往右。|右往走。|往＋方向＋動詞。
+「駅に行く」|我去车站。|我在去车站。|我去在车站。|「駅に行く」だけなら 在 は不要。
+=zh|reaction|相づち
+良い知らせを聞いて|太好了！|没办法。|对不起。|良い知らせには 太好了！
+「私も！」|我也是！|也我是！|我是也！|也 は主語の後ろ。
+話の続きを促す|然后呢？|再见！|不客气。|然后呢？＝それで？
+=zh|verbobj|動詞＋目的語
+「音楽を聴くのが好き」|我喜欢听音乐。|我喜欢音乐听。|我音乐喜欢听。|動詞＋目的語 の順。
+「中国語を勉強中」|我在学中文。|我学在中文。|我在中文学。|在＋動詞＝～している。
+「あまり好きじゃない」|我不太喜欢。|我太不喜欢。|我喜欢不太。|不太＋動詞＝あまり～ない。
+=zh|particle|文末の一語
+「食べに行こうよ」（提案）|我们去吃饭吧。|我们去吃饭吗。|我们去吃饭了。|提案の 吧。
+「私は日本人。あなたは？」|我是日本人，你呢？|我是日本人，你吗？|我是日本人，你吧？|聞き返しは 你呢？
+「もう1杯ください」|再来一杯。|又来一杯。|来再一杯。|これからの「もう一度」は 再。
+=zh|guo|経験の 过
+「日本に行ったことがある」|我去过日本。|我去日本过。|我过去日本。|動詞＋过。
+「行ったことがない」|我没去过。|我不去过。|我没去了过。|过 の否定は 没。
+「食べたことある？」|你吃过吗？|你吃吗过？|你过吃吗？|動詞＋过＋吗。
+=zh|bi|比較の 比
+「これはあれよりいい」|这个比那个好。|这个比那个很好。|这个好比那个很。|比 の文に 很 は入れない。
+「一番おいしい」|最好吃|很最好吃|好吃最|最＋形容詞。
+「こっちの方がもっといい」|这个更好。|这个好更。|这个很更好。|更＋形容詞。
+=zh|sandhi|声調変化
+不是 の 不 は何声で読む？|2声|4声|3声|4声の前の 不 は2声になる。
+一起 の 一 は何声で読む？|4声|1声|2声|1・2・3声の前の 一 は4声。
+一个 の 一 は何声で読む？|2声|1声|4声|4声（个 は元が4声）の前の 一 は2声。
+=zh|de|的 で説明する
+「私の友達の名前」|我朋友的名字|名字的我朋友|我朋友名字的|説明＋的＋名詞。
+「昨日知り合った友達」|昨天认识的朋友|朋友认识的昨天|认识昨天朋友的|文＋的＋名詞。
+「冷たいの（をください）」|冰的|的冰|冰得|名詞を省略して 形容詞＋的。
+=zh|result|結果を表す
+「見つからない」|找不到|不找到|找到不|動詞＋不＋結果。
+「財布をなくした」|我的钱包丢了。|我的钱包丢。|我丢钱包的。|起きたことには 了。
+「うるさくて聞こえない」|听不见|不听见|听见不|音が届かないのは 听不见。
+=zh|complement|得 で評価する
+「話すのが上手」|说得很好|说很好得|很好说得|動詞＋得＋評価。
+「お腹いっぱい食べた」|我吃饱了。|我饱吃了。|我吃了饱。|動詞＋結果＋了。
+「どんどん良くなる」|越来越好|越好越来|来越来好|越来越＋形容詞。
+=zh|conditional|もし～なら
+「雨なら行かない」|如果下雨，我就不去。|如果下雨，就我不去。|我就不去下雨如果。|就 は主語の後ろ。
+「時間があれば」|有时间的话|的话有时间|有的话时间|～的话 は、条件を言う前半部分の最後。
+「雨が降ったらどうする？」|下雨怎么办？|下雨怎么样办？|怎么办下雨吗？|怎么办＝どうしよう。

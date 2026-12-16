@@ -1,0 +1,231 @@
+# #場面ID|場面|状況
+# 段階|相手の発言|訳|あなたが伝えること|模範解答|相手の反応|訳
+# 同じ段階番号は、毎回どれか1つがランダムに選ばれる
+
+#airport|空港|入国審査から市内への移動まで
+1|Good afternoon. Passport, please. What's the purpose of your visit?|こんにちは。パスポートをお願いします。訪問の目的は？|観光で来たと言う|I'm here for sightseeing.|Okay.|わかりました。
+1|Hi there. Are you here on business or vacation?|こんにちは。仕事ですか、休暇ですか？|休暇だと言う|I'm here on vacation.|Nice.|いいですね。
+2|How long are you staying?|どのくらい滞在しますか？|1週間滞在すると言う|I'm staying for a week.|Alright.|わかりました。
+2|When are you going home?|いつ帰国しますか？|来週の日曜に帰ると言う|I'm going home next Sunday.|Alright.|わかりました。
+3|And where are you staying?|どちらに泊まりますか？|中心街のホテルに泊まると言う|I'm staying at a hotel downtown.|Okay, thank you.|はい、ありがとうございます。
+3|Are you traveling alone?|お一人での旅行ですか？|はい、でもここに友達がいると言う|Yes, but I have a friend here.|Okay, sounds good.|はい、いいですね。
+4|Do you have anything to declare?|申告するものはありますか？|ないと言う|No, I don't.|Great. You're all set.|結構です。以上です。
+4|Are you bringing any food with you?|食べ物を持ち込みますか？|お菓子だけだと言う|Just some snacks.|Thanks for telling me. Go ahead.|教えてくれてありがとう。お進みください。
+5|Welcome! Do you have any questions before you go?|ようこそ！行く前に何か質問はありますか？|街への行き方を聞く|How do I get to the city from here?|Take the train. It's downstairs.|電車に乗ってください。下の階です。
+5|Welcome! Is there anything else I can help you with?|ようこそ！他にお手伝いできることは？|SIMカードをどこで買えるか聞く|Where can I buy a SIM card?|There's a shop near the exit.|出口の近くに店があります。
+
+#hotel|ホテル|フロントでチェックインする
+1|Good evening. How can I help you?|こんばんは。ご用件は？|佐藤の名前で予約があると言う|I have a reservation under Sato.|Let me check.|確認します。
+1|Hi, welcome. Are you checking in?|いらっしゃいませ。チェックインですか？|はい、名前は佐藤だと言う|Yes, the name is Sato.|Thank you.|ありがとうございます。
+2|Your room will be ready in about an hour. Is that okay?|お部屋の準備に1時間ほどかかります。よろしいですか？|荷物を預けられるか聞く|That's fine. Can I leave my bags here?|Of course.|もちろんです。
+2|We have you for three nights, right?|3泊ですね？|はい、正しいと言う|Yes, that's right.|Perfect.|承知しました。
+3|Would you like a room with a view? It's ten dollars more.|眺めの良い部屋はいかがですか？10ドル追加です。|いいね、それにすると言う|Sounds good. I'll take it.|Great choice.|良い選択ですね。
+3|Do you prefer a high floor or a low floor?|高い階と低い階、どちらがいいですか？|高い階がいいと言う|A high floor, please.|No problem.|かしこまりました。
+4|Thanks for waiting. Your room is ready. Here's your key. Do you need anything else?|お待たせしました。お部屋の準備ができました。鍵です。他に何か必要ですか？|朝食の時間を聞く|What time is breakfast?|It's from seven to ten.|7時から10時です。
+4|Thanks for waiting. Here's your key card. Any questions?|お待たせしました。カードキーです。ご質問は？|Wi-Fiのパスワードを聞く|What's the Wi-Fi password?|It's on the card.|カードに書いてあります。
+5|Is this your first time in the city?|この街は初めてですか？|はい、近くのおいしい店を聞く|Yes. Is there anything good to eat around here?|Try the taco place on the corner.|角のタコス屋がおすすめです。
+5|Hi, this is the front desk. Is everything okay with your room?|（部屋に電話）フロントです。お部屋は問題ないですか？|エアコンが動かないと言う|The air conditioner isn't working.|I'm sorry. I'll send someone right away.|すみません、すぐ人を向かわせます。
+
+#taxi|タクシー|運転手と話しながら目的地へ
+1|Hey, where are you headed?|やあ、どこまで？|画面を見せてこの住所へ行けるか頼む|Can you take me to this address?|Sure, no problem.|いいよ。
+1|Hi! Where to?|どうも！どちらまで？|ビーチまでお願いする|To the beach, please.|You got it.|了解。
+2|There's a lot of traffic today.|今日は渋滞してるよ。|どのくらいかかるか聞く|How long will it take?|Maybe thirty minutes.|30分くらいかな。
+2|Do you want to take the highway? It's faster, but there's a toll.|高速を使う？早いけど料金がかかるよ。|急いでいるからお願いする|Yes, please. I'm in a bit of a hurry.|Okay, let's go.|OK、行こう。
+3|So, where are you from?|で、どこから来たの？|日本から休暇で来たと言う|I'm from Japan. I'm here on vacation.|Oh, I love Japanese food!|おお、日本食大好きだよ！
+3|Is this your first time here?|ここは初めて？|初めてで、とても気に入っていると言う|Yeah, and I love it so far.|That's great to hear.|それはよかった。
+4|Is the temperature okay back there?|後ろの温度は大丈夫？|少し寒いと言う|It's a little cold, actually.|Let me fix that.|調整するね。
+4|Do you mind if I play some music?|音楽かけてもいい？|全然いいよ、この曲が好きと言う|Not at all. I love this song!|Me too!|俺も！
+5|We're almost there. Where should I stop?|もうすぐだよ。どこで停める？|ここで降ろしてもらう|You can drop me off here.|Alright. Have a good one!|了解。いい一日を！
+5|Here we are. That's twenty-two dollars.|着いたよ。22ドルです。|カードで払えるか聞く|Can I pay by card?|Yep, just tap here.|うん、ここにタッチして。
+
+#restaurant|飲食店|入店から会計まで
+1|Hi, welcome in! How many?|いらっしゃいませ！何名様ですか？|2人だと言う|A table for two, please.|Right this way.|こちらへどうぞ。
+1|Hello! Do you have a reservation?|こんにちは！ご予約は？|していない、席があるか聞く|No, we don't. Do you have a table for two?|Let me see. Yes, follow me.|確認します。はい、こちらへ。
+2|Can I get you something to drink first?|先にお飲み物はいかがですか？|水をお願いする|Just water, please.|Sure thing.|かしこまりました。
+2|Are you ready to order, or do you need a minute?|ご注文はお決まりですか、もう少し後で？|おすすめを聞く|What do you recommend?|The grilled fish is amazing.|焼き魚が最高ですよ。
+3|What would you like?|何になさいますか？|ハンバーガーを玉ねぎ抜きで頼む|I'll have the burger without onions, please.|Got it.|承知しました。
+3|What can I get for you?|何にしましょう？|パスタを頼み、辛いか聞く|I'll have the pasta. Is it spicy?|Just a little.|少しだけ。
+4|How is everything?|お味はいかがですか？|すごくおいしいと言う|It's so good!|I'm glad to hear that.|それはよかったです。
+4|Sorry for the wait. Is everything okay?|お待たせしました。問題ないですか？|大丈夫、ナプキンをもう少しもらう|Yes, thanks. Can I get some more napkins?|Of course.|もちろんです。
+5|Did you save room for dessert?|デザートはいかがですか？|お腹いっぱいと言い、会計を頼む|I'm full, thanks. Can we get the check, please?|Sure, I'll be right back.|はい、すぐ戻ります。
+5|Can I get you anything else?|他に何かお持ちしますか？|残りを持ち帰る箱を頼む|Can we get a box for this?|No problem.|かしこまりました。
+
+#cafe|カフェ|注文して隣の人と話す
+1|Hi, what can I get started for you?|こんにちは、ご注文は？|ラテのSを頼む|Can I get a small latte, please?|Sure.|はい。
+1|Next! What would you like?|次の方！何にしますか？|冷たいコーヒーを頼む|I'd like an iced coffee, please.|Okay.|はい。
+2|For here or to go?|店内ですか、お持ち帰りですか？|店内だと言う|For here, please.|Great.|かしこまりました。
+2|Anything else for you?|他にご注文は？|以上です、ありがとうと言う|No, that's all, thanks.|You got it.|了解です。
+3|Can I get a name for the order?|お名前をいただけますか？|ユキと言う|It's Yuki.|Thanks, Yuki.|ありがとう、ユキ。
+3|That'll be five fifty.|5ドル50セントです。|カードで払うと言う|I'll pay by card.|Go ahead and tap.|タッチしてください。
+4|Oh hey, is this seat taken?|あ、ここ空いてますか？|空いてる、どうぞと言う|No, go ahead.|Thanks! It's so busy today.|ありがとう！今日は混んでるね。
+4|Hi, could you watch my laptop for a second?|ちょっとパソコン見ててもらえる？|いいよと言う|Sure, no problem.|Thank you so much!|本当にありがとう！
+5|So, do you live around here?|この辺に住んでるの？|旅行中だと言い、相手によく来るのか聞く|No, I'm just visiting. Do you come here often?|Almost every day!|ほぼ毎日！
+5|I like your bag, by the way.|ところで、そのバッグいいね。|お礼を言い、日本で買ったと言う|Thanks! I got it in Japan.|Japan? I've always wanted to go!|日本？ずっと行ってみたかったの！
+
+#bar|バー|カウンターで隣の人と飲む
+1|What are you having?|何にする？|生ビールは何があるか聞く|What do you have on tap?|We've got a great local beer.|おいしい地ビールがあるよ。
+1|Hey, what can I get you?|やあ、何にする？|ジントニックを頼む|Can I get a gin and tonic, please?|Coming right up.|すぐ作るよ。
+2|Do you want to start a tab?|まとめ払いにする？|今払うと言う|No, I'll pay now.|That's nine dollars.|9ドルです。
+2|Can I see your ID?|身分証を見せてもらえる？|はいどうぞと言う|Sure, here you go.|Thanks. You're good.|ありがとう。OKだよ。
+3|Hey, I haven't seen you here before.|やあ、ここでは初めて見る顔だね。|初めて来た、名前を言って相手の名前も聞く|It's my first time here. I'm Yuki. What's your name?|I'm Chris. Welcome!|クリスだよ。ようこそ！
+3|Is anyone sitting here?|ここ誰か座ってる？|どうぞ座ってと言う|No, have a seat.|Thanks. I'm Chris, by the way.|ありがとう。ちなみにクリスだよ。
+4|So what brings you here?|で、どうしてここに？|休暇中、このバーが気に入っていると言う|I'm on vacation. I love this bar.|It's the best one in town.|街で一番だよ。
+4|What do people drink where you're from?|あなたの国ではみんな何を飲むの？|日本ではハイボールを飲むと説明する|In Japan, we drink highballs. It's whiskey and soda.|That sounds good!|おいしそう！
+5|Want another one? This one's on me.|もう一杯どう？おごるよ。|お礼を言い、次は自分がおごると言う|Thanks! The next one's on me.|Deal. Cheers!|決まり。乾杯！
+5|Do you want one more drink?|もう一杯飲む？|今は大丈夫、ありがとうと言う|I'm good for now, thanks.|No worries.|気にしないで。
+
+#club|ナイトクラブ|入口からフロアまで
+1|Hey, can I see some ID?|身分証見せて。|見せて、入場料を聞く|Here you go. Is there a cover charge?|It's twenty tonight.|今夜は20ドル。
+1|Are you on the list?|リストに載ってる？|載っていない、いくらで入れるか聞く|No, I'm not. How much is it to get in?|Fifteen before midnight.|12時前なら15ドル。
+2|You need to check your bag over there.|バッグはあっちに預けて。|わかった、いくらか聞く|Okay. How much is it?|Five dollars.|5ドル。
+2|The second floor is hip-hop, and the first floor is house.|2階はヒップホップ、1階はハウスだよ。|今夜誰が出るか聞く|Cool. Who's playing tonight?|A DJ from London.|ロンドンのDJ。
+3|I love this song!|この曲大好き！|自分も！踊ろうと誘う|Me too! Do you want to dance?|Yeah, come on!|うん、行こう！
+3|Hey! Are you having fun?|やあ！楽しんでる？|すごく楽しい、相手にも聞く|I'm having so much fun! How about you?|Best night ever!|最高の夜！
+4|Sorry, what did you say?|ごめん、何て言った？|うるさいから外に出ようと言う|It's too loud. Let's go outside.|Good idea.|いいね。
+4|Who are you here with?|誰と来たの？|友達と来ていると言う|I'm here with my friends.|Nice, let's all hang out.|いいね、みんなで遊ぼう。
+5|We're going to another place. Want to come?|別の店に行くけど、来る？|もう帰る、会えてよかったと言う|I'm going to head out. It was great meeting you.|You too! Get home safe.|こちらこそ！気をつけて。
+5|Want to get some food after this?|この後何か食べに行く？|いいね、お腹ぺこぺこと言う|Yeah, I'm starving!|I know a great pizza place.|いいピザ屋知ってるよ。
+
+#shopping|買い物|店で服を探す
+1|Hi! Are you looking for anything special?|何かお探しですか？|見ているだけと言う|I'm just looking, thanks.|Okay, let me know if you need help.|何かあれば声をかけてください。
+1|Hello! Can I help you find something?|何かお探しですか？|Tシャツを探していると言う|I'm looking for a T-shirt.|They're right over here.|こちらにあります。
+2|This one is really popular.|これはとても人気ですよ。|試着していいか聞く|Can I try this on?|Sure, the fitting room is on the left.|どうぞ、試着室は左です。
+2|This shirt comes in black or white.|このシャツは黒と白があります。|黒で大きいサイズがあるか聞く|Do you have the black one in a bigger size?|Let me check for you.|お調べします。
+3|How does it fit?|サイズはいかがですか？|少し小さいと言う|It's a little too small.|I'll get you a bigger one.|大きいのをお持ちします。
+3|What do you think?|いかがですか？|気に入った、いくらか聞く|I like it. How much is it?|It's forty-five dollars.|45ドルです。
+4|If you buy two, the second one is half price.|2つ買うと2つ目は半額です。|じゃあ2つ買うと言う|Okay, I'll take two.|Great!|ありがとうございます！
+4|It's a bit expensive, but the quality is great.|少し高いですが品質は最高です。|もっと安いものがあるか聞く|Do you have anything cheaper?|These are on sale.|こちらがセール中です。
+5|Cash or card?|現金ですか、カードですか？|カードで払うと言う|Card, please.|Okay, go ahead and tap.|はい、タッチしてください。
+5|Do you need a receipt?|レシートは必要ですか？|はい、返品できるか聞く|Yes, please. Can I return it if it doesn't fit?|Yes, within thirty days.|はい、30日以内なら。
+
+#sightseeing|観光地|展望台でほかの旅行者と
+1|Hello! One ticket?|こんにちは！1枚ですか？|2枚お願いし、いくらか聞く|Two tickets, please. How much is it?|That's thirty dollars.|30ドルです。
+1|The last tour starts in ten minutes.|最後のツアーは10分後です。|どのくらい時間がかかるか聞く|How long does it take?|About an hour.|約1時間です。
+2|Excuse me, could you take our picture?|すみません、写真を撮ってもらえますか？|もちろん、1、2、3と言う|Sure! One, two, three!|Thanks! It came out great.|ありがとう！きれいに撮れてる。
+2|Wow, look at that view!|わあ、あの眺め！|こんなの見たことないと言う|I've never seen anything like this.|Me neither!|私も！
+3|Where are you visiting from?|どこから来たの？|日本から、3日目だと言う|I'm from Japan. I've been here for three days.|Oh, nice!|へえ、いいね！
+3|Have you been here before?|前にも来たことある？|初めて、相手はどうか聞く|No, it's my first time. How about you?|This is my third time.|私は3回目。
+4|What else have you seen so far?|これまで他に何を見た？|昨日ビーチに行ったと言う|I went to the beach yesterday.|The beaches here are so nice.|ここのビーチは最高だよね。
+4|Are you going to the old town, too?|旧市街にも行く？|行く価値があるか聞く|Is it worth going?|Absolutely. Go in the evening.|絶対。夕方に行って。
+5|We're getting lunch. Do you want to join us?|お昼を食べに行くけど、一緒にどう？|ぜひと言う|I'd love to!|Great, let's go!|よし、行こう！
+5|Well, enjoy the rest of your trip!|じゃあ、残りの旅を楽しんで！|あなたも、話せてよかったと言う|You too! It was nice talking to you.|Bye!|またね！
+
+#directions|道案内|迷って通行人に尋ねる
+1|You look lost. Do you need help?|迷ってるみたいだね。手伝おうか？|はい、駅への行き方を聞く|Yes, please. How do I get to the station?|Okay, let me think.|えーと、ちょっと待ってね。
+1|Hi, can I help you?|こんにちは、何かお困りですか？|道に迷った、この場所がどこか聞く|I think I'm lost. Where is this place?|Ah, I know it.|ああ、知ってるよ。
+2|Go straight and turn left at the second light.|まっすぐ行って2つ目の信号を左。|もう少しゆっくり言ってと頼む|Sorry, could you speak a little slower, please?|Sure. Go straight, then turn left.|いいよ。まっすぐ、それから左。
+2|It's about ten blocks that way, across from the park.|あっちに10ブロックくらい、公園の向かいだよ。|10ブロック、公園の向かいだね、と確認する|Ten blocks, across from the park, right?|Exactly.|その通り。
+3|You can walk, or take the bus.|歩いてもいいし、バスでもいいよ。|歩くとどのくらいか聞く|How long does it take to walk?|About fifteen minutes.|15分くらい。
+3|It's kind of far from here.|ここからちょっと遠いよ。|バスがあるか聞く|Is there a bus?|Yeah, number twelve.|うん、12番。
+4|Do you want me to show you on the map?|地図で教えようか？|はい、お願いすると言う|Yes, please. That would be great.|We're here, and it's right there.|今ここで、あそこだよ。
+4|I'm going that way. I can walk with you.|そっちに行くから一緒に歩こうか。|お礼を言い、一人で大丈夫と断る（夜や人通りの少ない所では断ってOK）|Thanks, but I'm okay on my own.|Okay, take care!|わかった、気をつけて！
+5|Are you here on vacation?|休暇で来たの？|はい、おすすめの場所を聞く|Yes. Is there anything I should see?|The market is really fun.|市場がすごく楽しいよ。
+5|Good luck!|うまく着けるといいね！|助けてくれたお礼を言う|Thanks for your help!|Anytime!|いつでも！
+
+#intro|初対面の自己紹介|宿の共有スペースで
+1|Hey! I don't think we've met. I'm Sam.|やあ！初めましてだよね。サムだよ。|名乗って、よろしくと言う|Hey, I'm Yuki. Nice to meet you.|You too!|こちらこそ！
+1|Hi! Are you staying here, too?|やあ！君もここに泊まってるの？|はい、名乗って相手の名前を聞く|Yeah, I'm Yuki. What's your name?|I'm Sam.|サムだよ。
+2|Where are you from?|出身は？|日本の大阪だと言う|I'm from Osaka, in Japan.|Cool! I've heard the food is great.|いいね！食べ物がおいしいって聞くよ。
+2|I like your accent. Where are you from?|そのアクセントいいね。どこから来たの？|日本、まだ英語を勉強中と言う|I'm from Japan. I'm still learning English.|Your English is good!|英語上手だよ！
+3|So what do you do?|お仕事は？|レストランで働いていると言い、聞き返す|I work at a restaurant. How about you?|I'm a photographer.|写真家だよ。
+3|Are you a student?|学生？|違う、レストランで働いていると言う|No, I work at a restaurant.|Oh, nice! I love cooking.|いいね！料理が大好きなんだ。
+4|What do you like to do for fun?|趣味は何？|音楽を聴くことと旅行が好きと言う|I like listening to music and traveling.|Me too! I love live music.|僕も！ライブが大好き。
+4|How long are you here for?|いつまでいるの？|5日間、相手はどうか聞く|I'm here for five days. How about you?|I leave on Sunday.|日曜に発つよ。
+5|We're going out tonight. You should come!|今夜出かけるんだ。おいでよ！|楽しそう、何時か聞く|That sounds fun! What time?|Eight o'clock, right here.|8時にここで。
+5|It was great talking to you!|話せてよかった！|こちらこそ、インスタをやってるか聞く|You too! Are you on Instagram?|Yeah, let me add you.|うん、追加するね。
+
+#local|現地のおすすめを聞く|地元の人から穴場を聞く
+1|Are you enjoying the city?|街を楽しんでる？|はい、地元の人が普段どこへ行くか聞く|Yes! Where do locals usually go?|Oh, good question.|お、いい質問だね。
+1|Is this your first time in town?|この街は初めて？|はい、必ず行くべき場所を聞く|Yeah. What's a must-see here?|There are so many!|たくさんあるよ！
+2|Do you like seafood?|シーフードは好き？|大好きと言う|Yeah, I love it.|Then you have to go to the harbor.|じゃあ港に行かないと。
+2|What kind of food are you looking for?|どんな食べ物がいい？|屋台料理を試したいと言う|I want to try street food.|The night market is perfect.|ナイトマーケットがぴったり。
+3|There's a small place near here. It's always full.|近くに小さな店がある。いつも満席だよ。|予約が必要か聞く|Do I need a reservation?|No, just go early.|ううん、早めに行けば大丈夫。
+3|It's a bit far, but it's worth it.|少し遠いけど行く価値あるよ。|どうやって行くか聞く|How do I get there?|Take the number five bus.|5番のバスに乗って。
+4|Get the noodles. Trust me.|麺を頼んで。間違いないから。|辛いか聞く|Are they spicy?|A little, but so good.|少しね、でも最高だよ。
+4|Don't go on Monday. It's closed.|月曜は休みだから行かないで。|わかった、明日行くと言う|Got it. I'll go tomorrow.|Perfect.|完璧。
+5|Anything else you want to know?|他に知りたいことある？|避けるべき場所を聞く|Is there anywhere I should avoid?|Be careful near the station at night.|夜の駅周辺は気をつけて。
+5|Tell me what you think after!|後で感想教えてね！|絶対行く、ありがとうと言う|I'll definitely check it out. Thanks!|Enjoy!|楽しんで！
+
+#hobby|趣味・仕事・休日|友達の友達と話す
+1|So, what do you do for work?|お仕事は何してるの？|レストランで働き、世界中のお客さんと話すと言う|I work at a restaurant. I talk to people from all over the world.|That sounds fun!|楽しそう！
+1|What do you do in your free time?|暇な時は何してる？|最近料理にハマっていると言う|I'm really into cooking these days.|Oh, nice! I love good food.|へえ、いいね！おいしいもの大好き。
+2|Do you like it?|好きなの？|大好き、でも時々大変と言う|I love it, but it's hard sometimes.|I get that.|わかるよ。
+2|How did you get into that?|きっかけは？|3年前に始めた、友達が教えてくれたと言う|I started three years ago. My friend taught me.|That's cool.|いいね。
+3|What do you usually do on your days off?|休みの日は普段何してる？|友達と出かけると言い、聞き返す|I usually go out with my friends. How about you?|I mostly sleep!|ほとんど寝てる！
+3|Are you into sports?|スポーツは好き？|あまり、でも見るのは好きと言う|Not really, but I like watching soccer.|Same! I watch it every weekend.|同じ！毎週末見てるよ。
+4|Have you seen any good movies lately?|最近いい映画見た？|先週見た、とても面白かったと言う|Yeah, I saw one last week. It was really funny.|Oh, I want to see something funny.|いいな、面白いのが見たい。
+4|I've been learning guitar, but I'm terrible.|ギターを習ってるけど下手なんだ。|すごい！どのくらいやってるか聞く|That's cool! How long have you been playing?|About six months.|半年くらい。
+5|We should do something this weekend.|週末何かしようよ。|いいね、ハイキングはどうか提案する|Yeah! How about going hiking?|I'm in!|乗った！
+5|You're really easy to talk to.|すごく話しやすいね。|ありがとう、あなたもと言う|Thanks! You too.|Let's hang out again.|また遊ぼう。
+
+#romance|恋愛・友人関係|気になる人や友達と少し深い話
+1|How do you two know each other?|二人はどういう知り合い？|高校からの友達と言う|We've been friends since high school.|That's so sweet.|素敵だね。
+1|So, are you seeing anyone?|で、付き合ってる人はいるの？|今は独り、相手にも聞く|No, I'm single right now. How about you?|Same here.|私も。
+2|What do you look for in a person?|どんな人がいい？|面白くて優しい人と言う|Someone who's funny and kind.|Good answer!|いい答え！
+2|I broke up with someone last month.|先月別れたばかりなんだ。|つらかったね、大丈夫か聞く|I'm sorry to hear that. Are you okay?|Yeah, I'm getting better.|うん、良くなってきた。
+3|Is dating different in Japan?|日本の恋愛は違う？|少し、日本では「付き合ってください」と言うと説明する|A little. In Japan, people say "please go out with me" first.|Really? That's interesting!|本当？面白いね！
+3|Were you always this friendly?|昔からこんなに気さくなの？|昔は内気だったと言う|No, I used to be really shy.|I can't believe that!|信じられない！
+4|I'm having a really good time.|すごく楽しいな。|自分も、あなたは話しやすいと言う|Me too. You're really easy to talk to.|Aw, thank you.|わあ、ありがとう。
+4|Are you looking for something serious?|真剣な付き合いを求めてる？|今は友達を作りたいと正直に言う|To be honest, I just want to make friends right now.|That's fair. I like that.|なるほど。いいと思う。
+5|Can I see you again?|また会える？|もちろん、金曜空いてるか聞く|Of course. Are you free on Friday?|Friday's perfect.|金曜、完璧。
+5|I should go home now.|そろそろ帰らないと。|着いたら連絡してと言う|Okay. Text me when you get home.|I will. Good night!|そうする。おやすみ！
+
+#sns|SNSの交換|別れ際に連絡先を聞く
+1|I have to go soon, but this was fun!|もう行かないと、でも楽しかった！|自分も、インスタをやってるか聞く|It was! Are you on Instagram?|Yeah, I am.|うん、やってるよ。
+1|We should stay in touch!|連絡取り合おうよ！|ぜひ、インスタで追加していいか聞く|Definitely! Can I add you on Instagram?|Sure, of course!|うん、もちろん！
+2|What's your username?|ユーザー名は？|見せると言い、QRコードをスキャンしてもらう|Let me show you. You can scan this.|Got it!|できた！
+2|Here, type in your name.|はい、名前を打って。|これが自分、猫の写真のやつと言う|This is me, the one with the cat.|Cute cat!|かわいい猫！
+3|Did it work?|できた？|今フォローしたと言う|Yeah, I just followed you.|Cool, I'll follow you back.|フォロー返すね。
+3|I don't use it much, so just text me.|あまり使わないからメッセージして。|わかった、番号を聞く|Okay. What's your number?|I'll type it for you.|打ってあげる。
+4|Can you send me the pictures from today?|今日の写真送ってくれる？|もちろん、今夜送ると言う|Sure! I'll send them tonight.|You're the best!|最高！
+4|Your photos are amazing!|写真すごくいいね！|ありがとう、旅行中にたくさん撮ったと言う|Thanks! I took a lot on this trip.|I love this one.|これ好き。
+5|Are you coming back next year?|来年また来る？|そう願っている、日本にも来てと言う|I hope so! You should come to Japan, too.|I'd love to!|ぜひ！
+5|Let's hang out before you leave.|帰る前に遊ぼうよ。|いいね、明日空いてるか聞く|Sounds good. Are you free tomorrow?|Yeah, after five.|うん、5時以降なら。
+
+#invite|食事や遊びへの誘い|予定を決める
+1|Hey, what are you doing tonight?|ねえ、今夜は何するの？|特に何も、どうしてか聞く|Nothing much. Why?|Let's do something!|何かしようよ！
+1|I'm so bored. Got any plans?|すごく暇。予定ある？|夕食に行こうと誘う|No. Do you want to grab dinner?|Yes! I'm starving.|うん！お腹ぺこぺこ。
+2|What are you in the mood for?|何の気分？|地元の料理が食べたいと言う|I want to try some local food.|I know just the place.|ぴったりの店があるよ。
+2|Thai or pizza?|タイ料理かピザ、どっち？|どちらでもいいと言う|Either is fine with me.|Let's do Thai, then.|じゃあタイ料理で。
+3|What time works for you?|何時がいい？|7時はどうか提案する|How about seven?|Seven is good.|7時でいいよ。
+3|Is eight too late?|8時じゃ遅い？|8時で大丈夫と言う|No, eight is fine.|Great.|よかった。
+4|Where should we meet?|どこで待ち合わせる？|駅の前で会おうと言う|Let's meet in front of the station.|Okay, cool.|OK、いいね。
+4|Do you want me to pick you up?|迎えに行こうか？|助かる、ホテルの前にいると言う|That would be great. I'll be in front of my hotel.|Okay, I'll text you.|OK、連絡するね。
+5|Oh, can my friend come, too?|あ、友達も来ていい？|もちろん、多いほど楽しいと言う|Of course. The more, the merrier!|Awesome. See you later!|最高。また後で！
+5|Oh no, I have to work tonight. Sorry!|しまった、今夜仕事だった。ごめん！|大丈夫、明日はどうか聞く|That's okay. How about tomorrow?|Tomorrow's perfect.|明日なら完璧。
+
+#jokes|冗談・リアクション|ノリよく返す
+1|Guess what! I met a famous singer today.|聞いて！今日有名な歌手に会ったの。|うそ！本当に？と驚く|No way! Are you serious?|Yes! At the supermarket!|本当！スーパーで！
+1|You won't believe what happened to me.|信じられないことが起きたんだ。|何があったか聞く|What happened?|I locked myself out in my pajamas!|パジャマのまま締め出されたの！
+2|And then I fell in front of everyone.|それでみんなの前で転んだの。|ああ、大丈夫だったか聞く|Oh no! Are you okay?|Yeah, but so embarrassed.|うん、でもすごく恥ずかしかった。
+2|I ate ten tacos for lunch.|お昼にタコスを10個食べた。|からかってるでしょと言う|You're messing with me, right?|Nope. Ten!|いや。10個！
+3|I told my boss I was sick, then I saw him at the beach.|上司に病気だと言ったのに、ビーチで会っちゃった。|めちゃくちゃ面白い！と言い、上司が何と言ったか聞く|That's hilarious! What did he say?|He said, "Feel better soon!"|「お大事に！」だって。
+3|My cat has more followers than me.|うちの猫、私よりフォロワーが多いの。|面白い！猫のアカウントを見せてと言う|That's so funny! Show me!|Look, he's a star.|見て、スターだよ。
+4|You're from Japan, so you're a ninja, right?|日本人だから忍者でしょ？|はい、でも秘密だと冗談で返す|Yes, but it's a secret.|Ha! I knew it!|あはは！やっぱり！
+4|I'm basically a professional dancer.|私は実質プロのダンサーだよ。|はいはい、じゃあ見せてと返す|Sure, sure. Show me!|Okay, watch this!|よし、見てて！
+5|Sorry, that was a bad joke.|ごめん、寒い冗談だった。|いや、面白かったと言う|No, it was funny!|You're too nice.|優しいなあ。
+5|Why did the bike fall over? Because it was two-tired!|自転車が倒れたのはなぜ？「two-tired」だから！|わからなかった、説明してと言う|I don't get it. Can you explain it?|"Two-tired" sounds like "too tired."|「two-tired（二輪の）」が「too tired（疲れすぎ）」に聞こえるんだ。
+
+#trouble|トラブル対応|紛失・体調不良・間違い
+1|You look worried. What's wrong?|心配そうだね。どうしたの？|財布をなくしたと言う|I lost my wallet.|Oh no, I'm sorry.|ああ、それは大変。
+1|Hello, how can I help?|こんにちは、どうしましたか？|携帯を盗まれたと言う|Someone stole my phone.|I'm sorry to hear that.|それはお気の毒に。
+2|When did you last have it?|最後に持っていたのはいつ？|1時間前、カフェでと言う|About an hour ago, at a cafe.|Okay, let me write that down.|はい、書いておきます。
+2|What does it look like?|どんな見た目ですか？|黒くて小さいと言う|It's small and black.|Okay, that helps.|はい、参考になります。
+3|Have you called your bank?|銀行には電話した？|まだ、電話を借りられるか聞く|Not yet. Can I use your phone?|Of course. Here.|もちろん。どうぞ。
+3|You need to fill out this form.|この用紙に記入が必要です。|手伝ってもらえるか聞く|Okay. Could you help me with it?|Sure, let's do it together.|ええ、一緒にやりましょう。
+4|You look pale. Are you feeling okay?|顔色が悪いよ。大丈夫？|体調が悪い、頭痛がすると言う|I'm not feeling well. I have a headache.|You should sit down.|座ったほうがいいよ。
+4|You don't look well. Do you need to see a doctor?|具合が悪そう。お医者さんに診てもらう？|いいえ、頭痛だけ。近くに薬局があるか聞く|No, I just have a headache. Is there a pharmacy near here?|Yes, next to the bank.|うん、銀行の隣。
+5|Is there anyone I can call for you?|誰かに連絡しましょうか？|友達に電話してもらえるか頼む|Can you call my friend, please?|Sure. Show me the number.|はい、番号を見せてください。
+5|Will you be okay now?|もう大丈夫そう？|はい、助けてくれて本当にありがとうと言う|Yes. Thank you so much for your help.|Take care!|お大事に！
+
+#free|自由な雑談|話題がころころ変わる会話
+1|Hey, how's it going?|やあ、調子どう？|いい感じ、相手にも聞く|Pretty good. How about you?|Not bad!|悪くないよ！
+1|How was your day?|今日はどうだった？|街を歩いて楽しかったと言う|It was great. I walked around the city.|Nice!|いいね！
+2|It's so hot today, right?|今日すごく暑いよね？|うん、溶けそうと言う|Yeah! I'm melting!|You get used to it.|慣れるよ。
+2|I just had the best coffee of my life.|人生最高のコーヒーを飲んだよ。|本当？どこで？と聞く|Really? Where?|The little shop by the park.|公園のそばの小さな店。
+3|What do you miss about home?|故郷の何が恋しい？|母の料理と言う|I miss my mom's cooking.|Aw, me too.|わあ、私も。
+3|If you could live anywhere, where would it be?|どこでも住めるならどこがいい？|海の近くに住みたいと言う|I'd live near the ocean.|Same!|同じ！
+4|I think people are on their phones too much.|みんなスマホを見すぎだと思う。|完全に同意、自分もと言う|I totally agree. I do it too, actually.|Ha, at least you're honest.|あはは、正直だね。
+4|I think small towns are better than big cities.|大都市より小さな町の方がいいと思う。|それはどうかな、夜景が好きと言う|I'm not so sure. I love city lights.|That's a good point.|確かにね。
+5|What are you doing this weekend?|週末は何するの？|まだわからない、相手の予定を聞く|I'm not sure yet. How about you?|I'm having a party. Come!|パーティーするよ。来て！
+5|Anyway, I should get going.|さて、そろそろ行かないと。|話せて楽しかった、またねと言う|It was fun talking to you. See you around!|See you!|またね！

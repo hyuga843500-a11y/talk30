@@ -1,0 +1,16 @@
+{
+  "name": "talk30",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "serve": "node tools/serve.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "pinyin-pro": "^3.29.5",
+    "ts-fsrs": "^6.0.1"
+  }
+}

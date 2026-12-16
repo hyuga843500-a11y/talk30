@@ -1,0 +1,230 @@
+# 英語 1-15日。書式:
+# @日|タイトル|場面ID|文法タグ
+# G 文法解説 / R カジュアル|丁寧|解説 / X 誤り|正しい形|理由
+# P 英文|日本語|音のヒント|解説|言い換え|返答例|返答例の訳
+# W 単語=意味;...   S 聞き取り文|訳|質問(日本語)|正解|誤答|誤答
+
+@1|初対面で名乗る・出身を言う|intro|be
+G 英語の文は「主語＋動詞」が土台。自分や相手の状態・正体は be動詞（I'm / You're / He's）で言います。会話ではほぼ必ず短縮形です。
+R Hey, I'm Yuki.|Hi, my name's Yuki. Nice to meet you.|同世代やバーでは Hey, I'm ... で十分。My name is ... は少し改まった響き。
+X I from Japan.|I'm from Japan.|日本語の「私は」につられて be動詞 が抜けやすい。
+P Hey, I'm Yuki. What's your name?|やあ、ユキです。名前は？|What's your → ワッツュア|自分が先に名乗ってから聞くと自然。|Hi, I'm Yuki. And you are?|I'm Sam. Nice to meet you.|サムだよ。よろしく。
+P Nice to meet you.|はじめまして。|meet you → ミーチュー|初対面限定。2回目以降は Nice to see you。|Good to meet you.|You too!|こちらこそ！
+P I'm from Japan.|日本から来ました。|from の o は弱く「フラム」|be from で出身。|I'm Japanese.|Oh cool! Which part?|いいね！どのあたり？
+P I'm from Osaka. It's in the west of Japan.|大阪出身です。日本の西の方です。|It's in → イッツィン|相手が場所を知らない前提で一言足すと会話が続く。|I'm from Osaka, in western Japan.|I've heard the food is great there.|食べ物がおいしいって聞いたよ。
+P I'm here on vacation.|休暇で来ています。|here on → ヒアオン|on vacation で「休暇中」。in ではない。|I'm just visiting.|Nice! How long are you here for?|いいね！どのくらいいるの？
+P Where are you from?|どちらの出身ですか？|Where are → ウェアラ|疑問文では be動詞 が主語の前に出る。|So where's home for you?|I'm from Chicago.|シカゴだよ。
+P Is this your first time here?|ここは初めてですか？|Is this → イズィス|話しかけるきっかけに便利。|Have you been here before?|No, I come here a lot.|いや、よく来るよ。
+P My English isn't perfect, but I love talking to people.|英語は完璧じゃないけど、人と話すのが大好きです。|isn't perfect → イズンパーフェクト|謝るより前向きに伝えると相手も話しやすい。|I'm still learning English.|Your English is great!|英語上手だよ！
+W vacation=休暇;first time=初めて;visit=訪れる;home=故郷・家;part=地域・部分;perfect=完璧な
+S Hi, I'm Emma. I'm from Canada, but I live here now. I'm a teacher. My husband is from Brazil.|こんにちは、エマです。カナダ出身ですが今はここに住んでいます。教師です。夫はブラジル出身です。|エマの出身はどこ？|カナダ|ブラジル|オーストラリア
+
+@2|聞き取れない時に切り返す|free|question
+G 聞き返しは会話力そのもの。「もう一度」「ゆっくり」「どういう意味？」を使い分けます。一般動詞の疑問文は Do / Does を文頭に置き、動詞は原形にします。
+R What was that?|Sorry, could you say that again?|友人には What was that? や Sorry? でOK。店員や初対面には could you。
+X What means this?|What does this mean?|一般動詞の疑問文には do / does が必要。動詞は原形 mean。
+P Sorry, could you say that again?|すみません、もう一度言ってもらえますか？|could you → クッジュー|最優先で覚える一文。|Sorry, what was that?|Sure. I said it's closed today.|もちろん。今日は休みだって言ったんだ。
+P Could you speak a little slower, please?|もう少しゆっくり話してもらえますか？|a little → アリル|slower は slow の比較級。|Can you slow down a bit?|Oh, sorry! Of course.|あ、ごめん！もちろん。
+P What does that mean?|それはどういう意味ですか？|What does that → ワッダズダッ|知らない語をその場で学ぶ魔法の一文。|What do you mean by that?|It means "very tired."|「すごく疲れた」って意味だよ。
+P How do you say this in English?|これは英語で何と言いますか？|How do you → ハウジュ|物を指さしながら使える。|What's this called in English?|We call it a ladle.|レードル（おたま）って言うよ。
+P I didn't catch that.|聞き取れませんでした。|catch that → キャッチダッ|catch は「聞き取る」。hear より「内容を取り逃した」感じ。|I missed that.|No problem. I'll say it again.|大丈夫。もう一回言うね。
+P Do you mean the one over there?|あそこのやつのこと？|one over → ワンノウヴァ|自分の理解を確認する言い方。|You mean that one?|Yeah, that's the one.|そう、それそれ。
+P Can you write it down for me?|書いてもらえますか？|write it down → ライリッダウン|住所や店名は書いてもらうのが確実。|Could you type it here?|Sure, do you have a pen?|いいよ、ペンある？
+P Got it. Thanks!|わかりました。ありがとう！|Got it → ガリッ|理解した合図。I understand より会話的。|Okay, I got it now.|No worries.|どういたしまして。
+W mean=意味する;slow down=速度を落とす;write down=書き留める;catch=聞き取る;again=もう一度;call=～と呼ぶ
+S Sorry, the kitchen is closed now. But you can still order drinks. The bar is open until two.|すみません、キッチンはもう終了しました。でも飲み物はまだ注文できます。バーは2時まで開いています。|今できることは？|飲み物の注文|食事の注文|席の予約
+
+@3|入国審査・空港|airport|present
+G 現在形は「習慣・事実」。予定が決まっていることは I'm staying のように現在進行形でも言えます。入国審査は短く事実だけ答えるのがコツ。
+R Just a few days.|I'm staying for five days.|審査官には具体的な数字で答えると追加質問が減る。
+X I stay in hotel.|I'm staying at a hotel.|一時的な滞在は進行形。数えられる名詞には a が必要。
+P I'm here for sightseeing.|観光で来ました。|here for → ヒアフォ|for＋名詞で目的。|I'm here on vacation.|How long are you staying?|どのくらい滞在しますか？
+P I'm staying for five days.|5日間滞在します。|staying for → ステインフォ|for＋期間。|I'll be here for five days.|Where are you staying?|どこに泊まりますか？
+P I'm staying at a hotel downtown.|中心街のホテルに泊まります。|at a → アダ|施設には at。downtown に前置詞は不要。|I have a hotel booked downtown.|Okay. Enjoy your stay.|わかりました。楽しんで。
+P Where can I pick up my bags?|荷物はどこで受け取れますか？|pick up → ピッカップ|pick up は「受け取る」。|Where's baggage claim?|Down the stairs, on your left.|階段を下りて左です。
+P My suitcase didn't come out.|スーツケースが出てきませんでした。|didn't come → ディンカム|didn't の後は原形。came にしない。|My bag is missing.|Please fill out this form.|この用紙に記入してください。
+P How do I get to the city from here?|ここから街へはどう行けばいいですか？|get to → ゲットゥ|get to ＋場所で「～に着く」。|What's the best way to get downtown?|The train is the fastest.|電車が一番早いよ。
+P Is there free Wi-Fi here?|ここに無料Wi-Fiはありますか？|Is there → イゼア|存在を聞く型。複数なら Are there。|Do you have free Wi-Fi?|Yes, the password is on the wall.|はい、パスワードは壁にあります。
+P Where can I buy a SIM card?|SIMカードはどこで買えますか？|can I → キャナイ|Where can I ＋動詞は旅行で一番使う型。|Is there a place that sells SIM cards?|There's a shop near the exit.|出口の近くに店があるよ。
+W sightseeing=観光;baggage claim=手荷物受取所;suitcase=スーツケース;exit=出口;missing=見当たらない;downtown=中心街
+S Attention please. The gate for flight two-oh-five has changed. Please go to gate eighteen. Boarding starts at four thirty.|お知らせします。205便の搭乗口が変更になりました。18番ゲートへお越しください。搭乗は4時半開始です。|新しいゲートは？|18番|80番|25番
+
+@4|タクシー・配車での移動|taxi|request
+G お願いは Can you...? が基本、Could you...? で丁寧に。please を付けるだけの命令文より柔らかく聞こえます。
+R Can you drop me here?|Could you drop me off here, please?|運転手には Can you ～ please? で十分丁寧。
+X Please go to here.|Can you take me here, please?|here / there / home の前に to は付けない。
+P Can you take me to this address?|この住所まで行ってもらえますか？|take me to → テイクミートゥ|スマホの画面を見せながら。|I need to go to this address.|Sure, hop in.|いいよ、乗って。
+P How long does it take?|どのくらい時間がかかりますか？|does it take → ダズィッテイク|時間がかかるは it takes。|How long will it take?|About twenty minutes.|20分くらい。
+P How much will it be?|いくらぐらいになりますか？|will it be → ウィリッビー|乗る前に確認すると安心。|About how much is it?|Around thirty dollars.|30ドルくらいだね。
+P Could you turn down the music a little?|音楽を少し小さくしてもらえますか？|turn down → ターンダウン|反対は turn up。|Can you turn the music down a bit?|Sure, no problem.|もちろん、いいよ。
+P You can drop me off here.|ここで降ろしてください。|drop me off → ドロッミーオフ|drop off で「降ろす」。|Right here is fine.|Okay, that's twenty-five dollars.|はい、25ドルです。
+P Can I pay by card?|カードで払えますか？|pay by → ペイバイ|手段は by。現金は in cash / with cash。|Do you take cards?|Yeah, tap right here.|うん、ここにタッチして。
+P Is there a lot of traffic at this time?|この時間は混んでいますか？|a lot of → アラダ|traffic は数えられない名詞。|Is traffic bad right now?|Yeah, it's rush hour.|うん、ラッシュアワーだよ。
+P I'm in a bit of a hurry.|少し急いでいます。|a bit of a → アビラヴァ|a bit of a で柔らかく。|I'm kind of in a rush.|I'll do my best.|なるべく頑張るよ。
+W address=住所;traffic=交通量;drop off=降ろす;hurry=急ぎ;turn down=音量を下げる;rush hour=混雑時間帯
+S The bridge is closed tonight, so we have to go around. It'll take about ten more minutes. Is that okay?|今夜は橋が閉鎖されているので迂回します。10分ほど余計にかかります。いいですか？|なぜ時間がかかる？|橋が閉鎖中|事故があった|雨が強い
+
+@5|ホテルのチェックインと要望|hotel|can
+G can は「できる」に加え、許可 Can I...?（～してもいい？）と依頼 Can you...?（～してくれる？）に使います。I と you で意味が変わる点に注意。
+R Can I get another towel?|Could I get another towel, please?|Could I は一段丁寧。ホテルでは get を使うと自然。
+X Can you borrow me an umbrella?|Can I borrow an umbrella?|borrow は「借りる」、貸すは lend。主語を I にする。
+P I have a reservation under Sato.|佐藤の名前で予約しています。|have a → ハヴァ|under＋名前で「～名義で」。|I booked a room. The name is Sato.|Can I see your passport, please?|パスポートをお願いします。
+P Can I check in early?|早めにチェックインできますか？|check in early → チェッキナーリー|部屋が空いていれば無料のことも多い。|Is it possible to check in early?|Your room isn't ready yet.|お部屋がまだ準備できていません。
+P Can I leave my bags here?|荷物をここに預けられますか？|leave my → リーヴマイ|leave は「置いていく」。|Could you hold my bags?|Sure, here's your ticket.|はい、引換券です。
+P What time is breakfast?|朝食は何時ですか？|What time is → ワッタイミズ|is を忘れずに。|When do you serve breakfast?|From seven to ten.|7時から10時です。
+P The air conditioner isn't working.|エアコンが動きません。|isn't working → イズンワーキン|機械の故障は not working。|There's something wrong with the AC.|I'll send someone up right away.|すぐに人を向かわせます。
+P Can I get another towel, please?|タオルをもう1枚もらえますか？|get another → ゲラナザー|another は「もう一つ」。|Could I have one more towel?|Of course. What's your room number?|もちろん。お部屋番号は？
+P Is there anything good to eat around here?|この辺においしいものはありますか？|good to eat → グットゥイート|anything＋形容詞の順。|Any good places to eat nearby?|There's a great taco place on the corner.|角にすごくいいタコス屋があるよ。
+P What time is checkout?|チェックアウトは何時ですか？|checkout は名詞なので1語|延長は Can I get a late checkout?|When do I have to check out?|It's at eleven.|11時です。
+W reservation=予約;towel=タオル;passport=パスポート;air conditioner=エアコン;nearby=近くに;early=早く
+S Your room is on the sixth floor. The elevator is behind you. Breakfast is on the second floor, and the pool closes at nine.|お部屋は6階です。エレベーターは後ろです。朝食は2階、プールは9時に閉まります。|朝食は何階？|2階|6階|9階
+
+@6|レストランで注文する|restaurant|request
+G 注文は I want より Can I get... / I'll have... が自然。I'd like ... は丁寧で誰にでも使えます。その場で決めたことは I'll（will）。
+R I'll have the burger.|I'd like the burger, please.|I want ... は子どもっぽく聞こえることがある。
+X I'll have a chicken.|I'll have the chicken.|a chicken は「鶏1羽」の響き。メニューの料理は the。
+P A table for two, please.|2人です。|table for → テイボーフォ|人数を伝える決まり文句。|Hi, there are two of us.|Inside or outside?|中と外どちらにします？
+P What do you recommend?|おすすめは何ですか？|What do you → ワッドゥユ|迷ったらこれ。|What's good here?|The seafood pasta is really popular.|シーフードパスタがすごく人気です。
+P I'll have the same.|同じものにします。|I'll have → アイルハヴ|友達や隣の人と同じものを頼む。|Same for me, please.|Great. Anything to drink?|かしこまりました。お飲み物は？
+P Can I get this without onions?|玉ねぎ抜きにできますか？|get this → ゲッディス|without＋苦手なもの。|No onions, please.|Sure, no problem.|はい、大丈夫です。
+P Is this spicy?|これは辛いですか？|Is this → イズィス|hot は「熱い」と紛らわしいので spicy。|How spicy is this?|It's a little spicy.|少し辛いです。
+P We're ready to order.|注文が決まりました。|ready to order → レディトゥオーダー|まだなら We need a minute.|Can we order?|Okay, what can I get you?|はい、何にしますか？
+P This is so good!|これすごくおいしい！|so good → ソウグッ|delicious より日常的で自然。|This is amazing!|I'm glad you like it.|気に入ってくれてよかった。
+P Can we get the check, please?|お会計をお願いします。|get the check → ゲッダチェック|イギリスでは the bill。|Could we have the bill?|Together or separate?|ご一緒ですか、別々ですか？
+W recommend=勧める;spicy=辛い;without=～なしで;order=注文する;check=伝票・会計;separate=別々の
+S Tonight's special is grilled salmon with rice. It comes with a small salad. We're out of the steak, I'm sorry.|今夜のおすすめは焼き鮭とライスです。小さなサラダが付きます。ステーキは売り切れです、すみません。|売り切れなのは？|ステーキ|サーモン|サラダ
+
+@7|カフェで雑談のきっかけを作る|cafe|article
+G 初めて話題に出す1つのものは a / an、互いに「どれか分かる」ものは the。数えられる1つのものを初めて話すなら a、指させるなら the。複数形や数えられない名詞に a は付けません。
+R Can I get a latte?|Could I have a latte, please?|カフェの列では Can I get a ... が定番。
+X I want coffee hot.|I'd like a hot coffee.|形容詞は名詞の前。店で1杯頼むときは a coffee と言える。
+P Can I get a small latte to go?|ラテのSを持ち帰りでください。|get a → ゲラ|店内なら for here。|A small latte to go, please.|Can I get a name for the order?|お名前をいただけますか？
+P For here, please.|店内でお願いします。|For here → フォヒア|For here or to go? と聞かれたときの返事。|I'll have it here.|Okay, I'll bring it over.|はい、お持ちします。
+P Is this seat taken?|この席、空いてますか？|seat taken → スィーッテイクン|直訳は「取られている？」。空いていれば返事は No。|Is anyone sitting here?|No, go ahead.|空いてるよ、どうぞ。
+P Could you watch my stuff for a second?|少し荷物を見ていてもらえますか？|watch my → ワッチマイ|海外では貴重品は預けず持っていこう。|Do you mind watching my bag?|Sure, no problem.|いいよ。
+P Do you come here often?|ここにはよく来るんですか？|come here often → カムヒアオーフン|常連か聞く定番。口説き文句にも聞こえるので明るくさらっと。|Are you a regular here?|Yeah, I work around here.|うん、この辺で働いてるんだ。
+P What are you reading?|何を読んでいるんですか？|What are you → ワラユ|相手の持ち物を話題にすると自然。|Is that book any good?|It's a book about space.|宇宙の本だよ。
+P I like your tattoo.|そのタトゥー、いいですね。|like your → ライキュア|I like your ... は気軽な褒め言葉の型。|Your tattoo is so cool.|Thanks! I got it in Thailand.|ありがとう！タイで入れたんだ。
+P Is it okay if I sit here?|ここに座ってもいいですか？|okay if I → オケイファイ|Is it okay if I ＋動詞で許可を取る。|Do you mind if I sit here?|Of course, go for it.|もちろん、どうぞ。
+W seat=席;to go=持ち帰りで;often=よく;stuff=荷物・もの;regular=常連;sit=座る
+S I usually come here in the morning because it's quiet. I get a black coffee and read for an hour. After that, I go to work.|静かなので普段は朝ここに来ます。ブラックコーヒーを買って1時間読書します。その後仕事に行きます。|なぜ朝に来る？|静かだから|安いから|職場が隣だから
+
+@8|過去の話をする|free|past
+G 過去の出来事は過去形。日常会話の動詞は不規則が多い（go→went, have→had, eat→ate, see→saw）。否定・疑問は did＋原形。
+R I went to the beach. It was awesome.|I went to the beach. It was wonderful.|awesome はカジュアルな「最高」。
+X I didn't went there.|I didn't go there.|did が過去を示すので、動詞は原形に戻す。
+P I got here yesterday.|昨日着きました。|got here → ガッヒア|get here で「ここに着く」。|I arrived yesterday.|Oh, how was your flight?|フライトどうだった？
+P I went to the beach this morning.|今朝ビーチに行きました。|went to the → ウェントゥダ|this morning に前置詞は不要。|I was at the beach this morning.|Nice! Was it crowded?|いいね！混んでた？
+P What did you do today?|今日は何をしたの？|did you → ディジュ|宿や夜の会話の鉄板。|How was your day?|I just walked around the city.|街をぶらぶら歩いたよ。
+P How was your weekend?|週末はどうだった？|How was your → ハウワズュア|How was ...? は万能。trip, dinner などに入れ替え。|Did you have a good weekend?|It was pretty relaxing.|けっこうのんびりできたよ。
+P It was so much fun.|すごく楽しかった。|much fun → マッチファン|fun は名詞なので so much fun。|I had a great time.|I wish I'd been there!|私も行きたかった！
+P I ate way too much.|食べすぎちゃった。|ate way → エイトウェイ|way は too を強める口語。|I'm so full.|Same here!|私も！
+P I got lost, but it was kind of fun.|道に迷ったけど、ちょっと楽しかった。|kind of → カインダ|got lost で「迷った」。|I lost my way, but I enjoyed it.|That's the best way to see a city.|それが街を見る一番の方法だよ。
+P I forgot to bring my charger.|充電器を持ってくるのを忘れた。|forgot to → フォガットゥ|forget to ＋動詞で「～し忘れる」。|I left my charger at home.|You can borrow mine.|私のを貸すよ。
+W yesterday=昨日;crowded=混んでいる;fun=楽しいこと;lost=道に迷った;forget=忘れる;charger=充電器
+S Last night we went to a small jazz bar. The music was great, but we couldn't find a taxi after. We had to walk home, and it took an hour.|昨夜は小さなジャズバーに行った。音楽は最高だったけど、その後タクシーが見つからず、1時間歩いて帰った。|どうやって帰った？|歩いて|タクシーで|電車で
+
+@9|予定と誘い|invite|future
+G 未来は3つを使い分け。be going to＝決めてある予定、will＝その場の決定、現在進行形＝手配済みの予定。誘いは Do you want to...?（＝wanna）。
+R Wanna grab a drink?|Would you like to get a drink?|wanna は want to の口語音。恋愛でも友人でもこの軽さが自然。
+X I will go to eat with you?|Do you want to go eat with me?|誘うときは自分の未来ではなく相手の気持ちを聞く。
+P Do you want to grab something to eat?|何か食べに行かない？|want to → ワナ|grab は「さっと食べる・買う」。|Wanna get some food?|Yeah, I'm starving.|うん、お腹ぺこぺこ。
+P What are you doing tonight?|今夜は何をするの？|What are you doing → ワラユドゥーイン|進行形で予定を聞く。誘う前の一言。|Do you have plans tonight?|Nothing much. Why?|特に何も。どうして？
+P I'm going to check out the night market.|ナイトマーケットを見に行くつもり。|going to → ガナ|check out は「見てみる」。|I'm planning to go to the night market.|Can I come with you?|一緒に行ってもいい？
+P Do you want to come with us?|一緒に来ない？|want to come → ワナカム|with us を付けると歓迎の気持ちが伝わる。|You should come with us!|Sure, that sounds fun!|うん、楽しそう！
+P What time should we meet?|何時に待ち合わせる？|should we → シュドゥウィ|should we で「～しようか」の相談。|When do you want to meet?|How about seven?|7時はどう？
+P Let's meet in front of the station.|駅の前で会おう。|in front of → インフランタヴ|in front of で「～の前」。|How about we meet at the station?|Okay, see you there.|OK、じゃあそこで。
+P I can't tonight, but how about tomorrow?|今夜は無理だけど、明日はどう？|can't の t は飲み込む|断るときは代案を添えると好意的。|Tonight's no good. Are you free tomorrow?|Tomorrow works for me.|明日なら大丈夫。
+P I'm running a little late. Sorry!|少し遅れそう。ごめん！|running a → ランニンナ|遅刻の連絡。「走っている」ではない。|I'll be about ten minutes late.|No rush. Take your time.|急がなくていいよ、ゆっくり来て。
+W tonight=今夜;plan=予定;grab=さっと手に入れる;meet=会う;free=暇な;late=遅れて
+S So we're meeting at six thirty, not seven. The movie starts at seven fifteen. Let's get something to eat first.|集合は7時じゃなくて6時半ね。映画は7時15分に始まるよ。先に何か食べよう。|集合は何時？|6時半|7時|7時15分
+
+@10|道を聞く・案内を理解する|directions|preposition
+G 場所の前置詞は at＝点、on＝接触・通り沿い、in＝中。道案内では next to（隣）、across from（向かい）、around the corner（すぐそこ）が頻出。
+R Hey, where's the station?|Excuse me, do you know where the station is?|知らない人には Excuse me から。do you know の後は where the station is の語順。
+X Do you know where is the station?|Do you know where the station is?|文の中に入った疑問文は普通の語順に戻る。
+P Excuse me, how do I get to the station?|すみません、駅へはどう行けばいいですか？|get to the → ゲットゥダ|道を聞く基本の型。|What's the best way to the station?|Go straight for two blocks.|2ブロックまっすぐ行って。
+P Is it within walking distance?|歩ける距離ですか？|within walking → ウィズィンウォーキン|無理なら It's too far to walk と返ってくる。|Can I walk there?|Yeah, it's a ten-minute walk.|うん、歩いて10分だよ。
+P Do you know where the restroom is?|トイレがどこか知っていますか？|where the → ウェアダ|間接疑問は「主語＋動詞」の順。|Where's the restroom?|It's down the hall, on the right.|廊下の先の右側です。
+P Should I turn left or right?|左に曲がるの？右？|left or right → レフトァライト|or の前は上げ、最後は下げる。|Is it left or right?|Turn left at the light.|信号を左に曲がって。
+P Is it on this street?|この通り沿いですか？|on this → オンニス|通りには on を使う。|Is it along here?|No, it's one street over.|いや、1本隣の通りだよ。
+P I think I'm lost. Can you help me?|道に迷ったみたいです。助けてもらえますか？|think I'm → スィンカイム|I think を付けると柔らかい。|Sorry, I don't know where I am.|Where are you trying to go?|どこに行きたいの？
+P Can you show me on the map?|地図で教えてもらえますか？|show me on → ショウミーオン|tell より show（見せて教える）。|Where is it on the map?|Sure. We're right here.|いいよ。今ここだね。
+P It's right across from the bank.|銀行のちょうど向かいです。|across from → アクロスフロム|right は「ちょうど」の強調。|It's opposite the bank.|Ah, I see it now. Thanks!|ああ、見えました。ありがとう！
+W straight=まっすぐ;corner=角;restroom=トイレ;across from=～の向かい;block=区画;map=地図
+S Go straight and turn right at the bank. You'll see a park on your left. The museum is just behind the park.|まっすぐ行って銀行を右折。左に公園が見えます。美術館は公園のすぐ裏です。|美術館はどこ？|公園の裏|銀行の隣|公園の向かい
+
+@11|買い物と値段交渉|shopping|countable
+G 数えられる名詞は many / a few、数えられない名詞は much / a little。会話では両方に使える a lot of が便利。値段は How much。
+R Can you do forty?|Is there any chance of a discount?|市場では Can you do ＋金額? が気軽。普通の店では値切らない。
+X How much is these?|How much are these?|複数なら are。靴やズボンも複数扱い。
+P I'm just looking, thanks.|見ているだけです、ありがとう。|just looking → ジャスルッキン|声をかけられたときの定番。無視は失礼。|Just browsing, thank you.|Okay, let me know if you need help.|何かあれば声をかけてね。
+P How much is this?|これはいくらですか？|much is this → マッチイズィス|複数なら How much are these?|What's the price on this?|It's forty-five dollars.|45ドルです。
+P Can I try this on?|試着してもいいですか？|try this on → チュライディスオン|this や it は必ず try と on の間に入れる。|Where are the fitting rooms?|Sure, the fitting room is over there.|どうぞ、試着室はあちらです。
+P Do you have this in a bigger size?|もっと大きいサイズはありますか？|this in a → ディスィナ|in＋サイズ・色。|Do you have a larger one?|Let me check in the back.|裏を見てきますね。
+P It's a little too expensive for me.|私には少し高すぎます。|little too → リルトゥー|It's expensive. だけより柔らかい。|That's a bit over my budget.|How about this one? It's on sale.|これはどう？セール中だよ。
+P Can you give me a discount?|安くしてもらえますか？|give me a → ギミア|市場や個人商店向け。|Can you do any better on the price?|If you buy two, I can.|2つ買うならいいよ。
+P I'll take this one.|これにします。|take this → テイクディス|買うと決めた一言。buy より自然。|I'll get this one.|Great! Cash or card?|ありがとうございます！現金ですか、カードですか？
+P Do you have anything cheaper?|もっと安いものはありますか？|anything cheaper → エニスィンチーパ|anything＋比較級。|Is there a cheaper one?|These ones are only ten dollars.|こちらならたった10ドルです。
+W expensive=高価な;cheap=安い;discount=割引;size=サイズ;try on=試着する;cash=現金
+S These shoes are usually eighty dollars, but today they're half price. If you buy two pairs, you get a free bag too.|この靴は普段80ドルですが今日は半額です。2足買うと無料でバッグも付きます。|今日の靴1足の値段は？|40ドル|80ドル|20ドル
+
+@12|相づちとリアクション|jokes|reaction
+G 英語では黙って聞くと「興味がない」と受け取られがち。短い反応＋質問で返すのが会話を続ける型です。過去の話には Did you? のように助動詞だけで返せます。
+R No way!|Oh, really?|No way! は「まさか！」。否定ではなく驚き。
+X Really? (毎回同じ)|No way! / That's crazy. / Good for you!|同じ相づちの連発は棒読みに聞こえる。3種類を回そう。
+P No way! Are you serious?|うそでしょ！本当に？|Are you → アユ|驚きの定番。明るい声で。|You're kidding!|I'm serious! It really happened.|本当だって！実際あったんだよ。
+P That makes sense.|なるほど、納得。|makes sense → メイクセンス|理屈がわかった時の相づち。|Ah, I see.|Right? That's what I thought.|でしょ？私もそう思った。
+P Same here.|私も。|Same here → セイムヒア|Me too と同じ。否定文への「私も」は Me neither。|Me too.|Really? We have a lot in common!|本当？共通点が多いね！
+P That sounds amazing.|それは最高だね。|sounds amazing → サウンザメイズィン|聞いた話への感想は sounds。|That sounds so cool.|You should try it sometime.|いつかやってみなよ。
+P Oh no, that's too bad.|ああ、それは残念だね。|that's too → ダッツトゥ|軽い不運に。深刻な話には I'm so sorry to hear that。|Oh, that sucks.|Yeah, but I'm okay now.|うん、でももう大丈夫。
+P Good for you!|よかったね！すごいじゃん！|Good for you → グッフォユー|平坦な声だと皮肉に聞こえるので明るく。|I'm so happy for you!|Thanks! I'm really excited.|ありがとう！すごく楽しみ。
+P Wait, what happened next?|待って、それでどうなったの？|what happened → ワッハプン|話の続きを促す最強の相づち。|And then what?|He just walked away!|彼、そのまま行っちゃったの！
+P It depends.|場合によるね。|It depends → イッディペンズ|即答できない質問に。on＋名詞で「～次第」。|That depends.|On what?|何によって？
+W serious=本気の;amazing=すばらしい;make sense=筋が通る;depend=～次第である;happen=起こる;excited=わくわくした
+S You won't believe this. I lost my wallet yesterday, and today a man brought it to my hotel. All the money was still there!|信じられない話なんだけど、昨日財布をなくして、今日男性がホテルに届けてくれた。お金も全部残ってた！|財布はどうなった？|お金ごと戻った|お金だけ盗まれた|見つからなかった
+
+@13|趣味・好きなことを話す|hobby|gerund
+G 「～すること」は動詞＋ing。like / love / enjoy の後に置きます。enjoy は必ず -ing。「ハマっている」は be into。
+R I'm really into K-pop.|I enjoy listening to K-pop.|be into は会話で大活躍。
+X My hobby is watch movies.|I like watching movies.|My hobby is ... は教科書的。I like / I'm into が自然。
+P What do you like to do in your free time?|暇なときは何をするのが好き？|What do you → ワッドゥユ|What are your hobbies? より自然。|What do you do for fun?|I play guitar, and I hike a lot.|ギターと、よくハイキング。
+P I'm really into cooking these days.|最近料理にハマってるんだ。|into cooking → イントゥクッキン|into の後は名詞か -ing。|I've been cooking a lot lately.|What do you like to make?|何を作るのが好き？
+P What kind of music do you listen to?|どんな音楽を聴くの？|kind of → カインダ|listen には to が必要。|What music are you into?|Mostly hip-hop and R&B.|ほとんどヒップホップとR&B。
+P I love trying local food.|地元の料理を試すのが大好き。|trying local → チュライン ローカル|旅先で話が広がる一言。|I love eating what locals eat.|Then you have to try the noodles here.|じゃあここの麺を食べないと。
+P I'm not really into sports.|スポーツはあまり好きじゃないんだ。|not really into → ナッリアリーイントゥ|I don't like より柔らかい否定。|Sports aren't really my thing.|That's fine. Me neither.|いいよ。私も。
+P How did you get into that?|どうしてそれを始めたの？|did you → ディジュ|相手の物語を引き出す質問。|What got you started?|My dad taught me when I was a kid.|子どもの頃に父が教えてくれたんだ。
+P Have you seen any good shows lately?|最近面白い番組見た？|seen any → スィーンエニー|「最近」の経験は現在完了。|Watched anything good recently?|Yes! You have to watch this one.|うん！これは絶対見て。
+P We should go together sometime.|今度一緒に行こうよ。|should go → シュッゴウ|共通の趣味が見つかったら。|Let's go together one day.|I'd love that!|ぜひ！
+W free time=暇な時間;into=～に夢中で;lately=最近;local=地元の;kind=種類;together=一緒に
+S On weekends I like to surf. I started two years ago because my sister wanted someone to go with. Now I'm better than her!|週末はサーフィンをする。2年前、姉が一緒に行く人を欲しがっていて始めた。今では姉より上手い！|始めたきっかけは？|姉が一緒に行く人を探していた|友人に誘われた|大会に出るため
+
+@14|仕事と普段の生活|hobby|present
+G 仕事は I work at＋会社、I work in＋業界、I'm a＋職種。三人称単数（he / she / it）の現在形は動詞に -s を付けます。
+R What do you do?|What do you do for work?|What is your job? は尋問調に聞こえやすい。
+X She work in a hospital.|She works in a hospital.|he / she / it の現在形には -s。
+P What do you do for work?|お仕事は何ですか？|do for work → ドゥフォワーク|for work を付けると意味が明確。|What do you do?|I'm a nurse. How about you?|看護師だよ。あなたは？
+P I work at a restaurant.|レストランで働いています。|work at a → ワーカダ|職場は at。|I'm in the restaurant business.|Oh, do you cook?|へえ、料理するの？
+P I talk to customers from all over the world.|世界中から来るお客さんと話します。|all over the → オーロウヴァダ|仕事の中身を一言足すと話が広がる。|I get customers from everywhere.|That sounds like a fun job.|楽しそうな仕事だね。
+P Do you like your job?|仕事は好き？|like your → ライキュア|深入りしすぎない良い質問。|Do you enjoy it?|Most of the time, yeah.|だいたいはね。
+P I usually work late.|普段は遅くまで働いています。|usually → ユージュアリー|頻度の語は一般動詞の前。|I work late most days.|That must be tiring.|それは疲れるでしょう。
+P I'm off on Mondays.|月曜日は休みです。|off on → オフォン|on＋曜日s で「毎週～曜」。|Monday is my day off.|Nice. What do you usually do?|いいね。普段は何してるの？
+P I've been doing this for three years.|この仕事を3年続けています。|I've been → アイヴビン|過去から今まで続くことは have been -ing。|I started three years ago.|Wow, you must be good at it.|わあ、きっと得意なんだね。
+P I want to work abroad someday.|いつか海外で働きたい。|want to work → ワナワーク|abroad の前に in や to は不要。|My dream is to work overseas.|You should totally do it.|絶対やるべきだよ。
+W customer=お客さん;usually=普段;day off=休日;abroad=海外で;tired=疲れた;dream=夢
+S My sister works at a hotel. She starts at six in the morning, so she goes to bed at nine. We never have dinner together.|姉はホテルで働いています。朝6時に始まるので9時に寝ます。一緒に夕食をとることはありません。|姉は何時に寝る？|9時|6時|11時
+
+@15|バーで飲む・会話に入る|bar|would
+G would like は want の丁寧形、I'd rather は「どちらかと言えば～したい」、Would you...? は丁寧な依頼。バーでは短い注文が好まれます。
+R Can I get a beer?|I'd like a beer, please.|混んだバーでは短くはっきり。
+X I'd like drink a beer.|I'd like to drink a beer.|would like の後の動詞には to が必要。
+P Can I get a gin and tonic, please?|ジントニックをください。|gin and tonic → ジンナンタニック|and は弱く「ン」。|I'll have a gin and tonic.|Want to start a tab?|まとめ払いにしますか？
+P What do you have on tap?|生ビールは何がありますか？|on tap → オンタップ|tap はビールの注ぎ口。|What beers do you have?|We have two local beers.|地元のビールが2種類あります。
+P Can I buy you a drink?|一杯おごらせてもらえる？|buy you a → バイユア|断られたらさらっと引くのがマナー。|What are you drinking?|That's sweet, thank you.|優しいね、ありがとう。
+P This one's on me.|ここは私がおごるよ。|on me → オンミー|on me で「私のおごり」。|I'll get this round.|Thanks! Next one's on me.|ありがとう！次は私がおごるね。
+P Cheers!|乾杯！|Cheers → チアーズ|目を見て言う文化の国も多い。|To new friends!|Cheers! Where are you guys from?|乾杯！みんなどこから？
+P I'm good for now, thanks.|今は大丈夫です、ありがとう。|good for now → グッフォナウ|おかわりをやんわり断る。No thank you より軽い。|I'm okay, thanks.|Okay, just let me know.|了解、何かあれば言って。
+P I don't drink much.|お酒はあまり飲まないんです。|don't drink → ドンジュリンク|飲まないなら I don't drink.|I'm not a big drinker.|That's cool. They have great juice too.|全然いいよ。ジュースもおいしいし。
+P Do you mind if I join you?|ご一緒してもいいですか？|mind if I → マインディファイ|mind は「嫌がる」。OKなら返事は Not at all.|Can I join you guys?|Not at all. Have a seat.|全然いいよ。座って。
+W beer=ビール;drink=飲み物・飲む;join=加わる;tab=つけ・まとめ会計;round=全員分の一杯;mind=気にする
+S Happy hour is from five to seven. All beers are four dollars, and cocktails are two dollars off. Food is full price.|ハッピーアワーは5時から7時。ビールは全部4ドル、カクテルは2ドル引き。食事は通常価格です。|ビールはいくら？|4ドル|2ドル|7ドル

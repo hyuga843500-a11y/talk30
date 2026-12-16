@@ -1,0 +1,224 @@
+@16|観光地で経験を話す|sightseeing|perfect
+G 現在完了 have＋過去分詞 は「今までの経験」「今に影響すること」。日時を言うときは過去形にします（I went there last year.）。
+R Ever been to Kyoto?|Have you ever been to Kyoto?|親しい会話では Have you が落ちることも。
+X I have been there last year.|I went there last year.|last year のような過去の時点があるなら過去形。
+P Have you ever been to Japan?|日本に行ったことはある？|ever been → エヴァビン|ever は「今までに」。|Have you visited Japan before?|Not yet, but I really want to go.|まだだけど、すごく行きたい。
+P I've never seen anything like this.|こんなの初めて見た。|seen anything → スィーンエニスィン|感動を伝える定番。|This is a first for me.|It's beautiful, isn't it?|きれいだよね。
+P Could you take a picture of us?|私たちの写真を撮ってもらえますか？|take a → テイカ|自分1人なら of me。|Would you mind taking our picture?|Sure! Say cheese!|いいよ！はいチーズ！
+P Do you want me to take one for you?|撮りましょうか？|want me to → ワンミートゥ|want＋人＋to で「人に～してほしい」。|I can take one for you if you want.|Oh, that would be great!|わあ、助かります！
+P How much is the entrance fee?|入場料はいくらですか？|is the entrance → イズィエントランス|ticket でも通じる。|How much are the tickets?|It's free on Sundays.|日曜日は無料です。
+P What time does it close?|何時に閉まりますか？|does it → ダズィッ|does の後は原形 close。|When do you close?|Last entry is at five.|最終入場は5時です。
+P Is it worth going to the top?|上まで行く価値はありますか？|worth going → ワースゴーイン|worth＋-ing で「～する価値がある」。|Should I go to the top?|Definitely. The view is incredible.|絶対に。眺めが最高だよ。
+P I've been here for three days.|ここに来て3日になります。|I've been → アイヴビン|for＋期間、since＋起点。|I got here three days ago.|What have you seen so far?|これまで何を見たの？
+W picture=写真;view=眺め;entrance=入口;worth=価値がある;close=閉まる;ever=今までに
+S The tower was built in eighteen ninety. It was closed for two years, but it opened again last month. The view at sunset is the best.|この塔は1890年に建てられました。2年間閉まっていましたが先月再開しました。日没の眺めが一番です。|塔が再開したのは？|先月|2年前|去年
+
+@17|現地のおすすめを聞く|local|comparative
+G 比較は -er / more ＋ than、最上級は the -est / the most。おすすめを聞くときは「地元の人が行く」を加えると観光客向けを避けられます。
+R Where do you guys usually go?|Is there anywhere you'd recommend?|you guys は性別に関係なく「みんな」。
+X This is more better.|This is better.|better 自体が比較級。more は不要。
+P Where do locals usually go?|地元の人は普段どこに行くの？|locals usually → ローカルズユージュアリー|観光客向けでない場所を知る質問。|Where do people around here go?|Most people go to the old town.|だいたいみんな旧市街に行くね。
+P What's the best place for street food?|屋台料理ならどこが一番？|best place → ベスプレイス|the＋最上級。|Where can I get good street food?|The market behind the church.|教会の裏の市場だね。
+P Is it better to go at night?|夜に行くほうがいい？|better to → ベラトゥ|Is it better to ＋動詞 で選択を相談。|Should I go at night?|Yeah, it's less crowded.|うん、空いてるよ。
+P What should I try first?|まず何を試すべき？|should I → シュダイ|おすすめが多い時に。|What's a must-try?|You have to try the fish tacos.|フィッシュタコスは絶対食べて。
+P Is there anywhere I should avoid?|避けたほうがいい場所はある？|anywhere I → エニウェアアイ|安全情報は現地の人に聞くのが一番。|Are there any areas I should stay away from?|Don't walk by the river late at night.|夜遅くに川沿いは歩かないで。
+P That's cheaper than I thought.|思ったより安い。|cheaper than → チーパダン|than I thought で「思ったより」。|I thought it would be more expensive.|Yeah, it's a really good deal.|うん、すごくお得だよ。
+P What's your favorite place in this city?|この街で一番好きな場所は？|favorite place → フェイヴリップレイス|個人の答えを引き出せる質問。|Where do you like to go the most?|There's a little park by the water.|水辺に小さな公園があるんだ。
+P I'll definitely check it out.|絶対行ってみるね。|check it out → チェキラウ|おすすめへの最高の返事。|I'll make sure to go.|Let me know what you think!|感想教えてね！
+W local=地元の人;better=より良い;favorite=お気に入りの;avoid=避ける;must-try=必食・必体験;deal=お得な取引
+S Don't eat near the main square. It's twice the price there. Walk five minutes north, and you'll find the place where my family eats.|中央広場の近くでは食べないで。値段が倍だから。北へ5分歩けば、私の家族が行く店があるよ。|なぜ広場の近くは避ける？|値段が高い|危険|店が少ない
+
+@18|会話を広げる質問|free|question
+G 質問は「相手の言葉の一部を拾って」5W1Hで返すと続きます。答えが Yes/No で終わらない How / What / Why を優先します。
+R How come?|Why is that?|How come は「どうして？」。語順は普通の文のまま（How come you left?）。
+X How do you think about it?|What do you think about it?|意見を聞くときは How ではなく What。
+P What's it like living here?|ここに住むのはどんな感じ？|What's it like → ワッツィッライク|住人の本音を引き出せる。|How do you like living here?|It's busy, but I love the energy.|忙しないけど、活気が大好き。
+P How long have you lived here?|ここに住んでどのくらい？|have you lived → ハヴユリヴド|今も続くことは現在完了。|Have you been here long?|About six years now.|もう6年くらいかな。
+P What made you move here?|どうしてここに引っ越してきたの？|made you → メイジュー|Why did you...? より柔らかい。make＋人＋原形。|What brought you here?|I came here for college and stayed.|大学で来て、そのまま残ったんだ。
+P What do you think about it?|それについてどう思う？|think about it → スィンカバウリッ|How ではなく What。|How do you feel about it?|Honestly, I'm not sure.|正直、よくわからない。
+P How about you?|あなたは？|about you → アバウチュー|聞かれて答えたら必ず返す一言。|What about you?|I'm the opposite!|私は真逆だよ！
+P Tell me more about that.|それ、もっと聞かせて。|Tell me more → テルミーモア|質問が浮かばない時の万能句。|I'd love to hear more.|Well, it's kind of a long story.|うーん、長い話なんだけど。
+P What was the best part?|一番よかったのは何？|best part → ベスパート|旅行や映画の話に。|What did you like the most?|The people, for sure.|間違いなく、人だね。
+P Why do you say that?|どうしてそう思うの？|do you say → ドゥユセイ|責める口調にならないよう穏やかに。|What makes you say that?|Because everyone is so kind here.|だってここの人みんな親切だから。
+W live=住む;move=引っ越す;think=考える;opposite=反対;honestly=正直に;story=話
+S I moved here because of my job, but I stayed because of the people. The winters are terrible, though. I still can't get used to them.|仕事で引っ越してきたけど、人が好きで残った。でも冬はひどい。まだ慣れない。|今も慣れないものは？|冬の寒さ|仕事|人づきあい
+
+@19|ナイトクラブで話す|club|linking
+G 音の連結：子音で終わる語＋母音で始まる語はつながります（get in → ゲリン）。t や d は母音に挟まれると「ラ行」っぽく、語末では飲み込まれます。
+R You guys having fun?|Are you enjoying yourselves?|クラブのような騒がしい場所では短文が基本。
+X Let's dancing!|Let's dance!|Let's の後は動詞の原形。
+P Is there a cover charge?|入場料はありますか？|there a cover → ゼアラカヴァ|cover だけでも通じる。|How much is it to get in?|It's twenty, but free before eleven.|20ドル、でも11時前は無料だよ。
+P How long is the line?|列はどのくらいですか？|is the line → イズダライン|イギリスでは queue。|How long is the wait?|About half an hour.|30分くらいかな。
+P Who's playing tonight?|今夜は誰が出るの？|Who's playing → フーズプレイン|DJや出演者を聞く。|Who's the DJ tonight?|Some DJ from Berlin.|ベルリンのDJだって。
+P Do you want to dance?|踊らない？|want to dance → ワナダンス|断られたら笑顔で引く。|Wanna dance?|Sure, let's go!|うん、行こう！
+P I love this song!|この曲大好き！|love this → ラヴディス|話しかけるきっかけに。|This is my song!|Me too! It's such a good one.|私も！最高だよね。
+P It's too loud. Let's go outside.|うるさすぎるね。外に出よう。|Let's go outside → レツゴウアウサイド|too＋形容詞は「～すぎる」。|I can't hear you. Wanna go outside?|Good idea. I need some air.|いいね。外の空気が吸いたい。
+P I'm here with my friends.|友達と来ています。|here with → ヒアウィズ|1人でいる時にも安全な返し方。|My friends are over there.|Cool, where are they?|いいね、どこにいるの？
+P I'm going to head out. It was great meeting you.|そろそろ帰るね。会えてよかった。|head out → ヘダウト|角が立たない帰り方。|I should get going. Nice meeting you.|You too! Get home safe.|こちらこそ！気をつけて帰ってね。
+W line=列;loud=音が大きい;outside=外に;song=曲;head out=出発する・帰る;safe=安全な
+S You need your ID to get in, and you can't bring a big bag. You can leave it over there for five dollars. Don't lose your ticket.|入るには身分証が必要で、大きなバッグは持ち込めません。あちらに5ドルで預けられます。札をなくさないで。|バッグはどうする？|5ドルで預ける|そのまま持って入る|ホテルに戻す
+
+@20|人間関係・恋愛の話|romance|relative
+G 人や物の説明は「名詞＋who / that ～」で後ろに足します。I have a friend who lives in Tokyo. のように、まず名詞を言ってから説明するのが英語の順番。
+R Are you seeing anyone?|Are you in a relationship?|seeing は「付き合っている」。直球の Do you have a boyfriend? より柔らかい。
+X I have a friend lives in Tokyo.|I have a friend who lives in Tokyo.|説明の動詞の前に who が必要。
+P Are you seeing anyone?|今、付き合っている人はいる？|seeing anyone → スィーイングエニワン|打ち解けてから。相手が濁したら話題を変える。|Are you single?|No, I'm single right now.|ううん、今は独り。
+P How do you two know each other?|二人はどうやって知り合ったの？|know each other → ノウイーチャザ|グループに入る時の良い質問。|How did you two meet?|We went to school together.|学校が一緒だったんだ。
+P We've been friends since high school.|高校からの友達です。|since high → スィンスハイ|since＋起点。|We met in high school.|Wow, that's a long time.|わあ、長いね。
+P I have a friend who lives near here.|この近くに住んでいる友達がいます。|friend who → フレンフー|who 以下で友達を説明。|One of my friends lives around here.|Oh, is that why you came?|ああ、それで来たの？
+P You're really easy to talk to.|すごく話しやすいね。|easy to talk to → イーズィトゥトークトゥ|最後の to を忘れずに。嬉しい褒め言葉。|I really like talking with you.|Aw, thanks. You too.|わあ、ありがとう。あなたもね。
+P I had a great time with you.|一緒にいてすごく楽しかった。|had a great → ハダグレイト|デートの後にも友達にも。|Tonight was really fun.|Me too. Let's do it again.|私も。また会おう。
+P We broke up a few months ago.|数か月前に別れたんだ。|broke up → ブロウカップ|break up で「別れる」。|We're not together anymore.|I'm sorry to hear that.|それはつらかったね。
+P I'm not looking for anything serious.|真剣な交際は求めていないんだ。|looking for anything → ルッキンフォエニスィン|気持ちは早めに正直に伝えるのが誠実。|I just want to make friends.|That's okay. I understand.|大丈夫、わかるよ。
+W relationship=交際・関係;single=独身の;each other=お互い;since=～以来;break up=別れる;easy=簡単な
+S My best friend met her husband on a train. He asked her for directions, and they talked for three hours. Now they have two kids.|親友は夫と電車で出会った。彼が道を尋ねて3時間話した。今は子どもが2人いる。|二人はどこで出会った？|電車|旅行会社|学校
+
+@21|SNS・連絡先の交換|sns|can
+G Can I...? に加え、Do you want to...?（提案）、Let me...（～させて）で押しつけがましくない言い方ができます。let＋人＋原形。
+R What's your Insta?|Could I get your Instagram?|若者同士は What's your Insta? で十分。
+X Please teach me your Instagram.|Can I get your Instagram?|連絡先などの情報は teach ではなく get / tell。
+P Are you on Instagram?|インスタやってる？|on Instagram → オニンスタグラム|SNSには on。|Do you have Instagram?|Yeah, let me show you.|うん、見せるね。
+P Can I add you?|追加していい？|add you → アジュー|フォローなら follow you。|Is it okay if I follow you?|Sure! What's your username?|もちろん！ユーザー名は？
+P Let me find you. Is this you?|探すね。これ？|find you → ファインジュー|画面を見せながら。|What's your username?|Yep, the one with the dog.|うん、犬の写真のやつ。
+P I'll send you the photos.|写真送るね。|send you the → センジュダ|連絡先を聞く自然な理由になる。|I'll send those pictures to you.|Yes, please! They're so good.|お願い！すごくいい写真だよ。
+P Let's keep in touch.|これからも連絡取り合おう。|keep in touch → キーピンタッチ|別れ際の定番。|Let's stay in touch.|Definitely. Text me anytime.|もちろん。いつでも連絡して。
+P Do you use WhatsApp?|WhatsAppは使ってる？|use WhatsApp → ユーズワッツァップ|LINEは海外では使わない人が多い。|Are you on WhatsApp?|Yeah, here's my number.|うん、これが番号。
+P If you come to Japan, let me know!|日本に来たら教えてね！|let me know → レッミーノウ|If の中は未来のことでも現在形。|Text me if you ever come to Japan!|I will! I want to see Osaka.|そうする！大阪を見てみたい。
+P Sorry, I don't really give that out.|ごめんなさい、それはあまり教えてないんです。|give that out → ギヴダダウト|断る権利は常にある。笑顔で短く。|I'd rather not, sorry.|No worries, I understand.|気にしないで、大丈夫。
+W add=追加する;send=送る;keep in touch=連絡を取り続ける;username=ユーザー名;text=メッセージを送る;photo=写真
+S I don't check Instagram very much, so just text me. My number ends in four seven. Send me a message now so I have yours.|インスタはあまり見ないからメッセージを送って。番号の末尾は47。今送ってくれればそちらの番号もわかるよ。|相手が望む連絡方法は？|電話番号へのメッセージ|インスタ|メール
+
+@22|冗談・からかいに返す|jokes|reaction
+G からかいや皮肉では、字面と逆の意味のこともあり、声のトーンで判断します。I'm just kidding. / You got me. の2つがあれば、言う側も返す側も乗れます。
+R You're messing with me.|Are you joking?|mess with は「からかう」。友人同士の軽い言い方。
+X You are joke.|You're joking.|joke は名詞・動詞。「冗談を言っている」は joking。
+P I'm just kidding!|冗談だよ！|just kidding → ジャスキディン|誤解されそうならすぐ添える。|I'm only joking!|Oh, you got me!|わ、だまされた！
+P You're messing with me, right?|からかってるでしょ？|messing with me → メッスィンウィズミー|笑顔で言うのがコツ。|Are you pulling my leg?|Maybe a little.|ちょっとだけね。
+P That's hilarious!|めちゃくちゃ面白い！|hilarious → ヒレァリアス|very funny より強い。|That's so funny!|I know, right?|でしょ？
+P I can't believe you did that!|そんなことしたなんて信じられない！|believe you → ビリーヴュ|驚きと笑いの反応。|You actually did that?|I know. It was so embarrassing.|ほんと、すごく恥ずかしかった。
+P Don't get me wrong, I love it.|誤解しないで、大好きなんだよ。|get me wrong → ゲッミーローング|後に本音を続けるクッション。|I'm not saying it's bad.|Sure, sure. I believe you.|はいはい、信じるよ。
+P Very funny.|はいはい、面白いね。|平坦に言うと皮肉、笑顔なら乗り|からかわれた時の返し。|Ha ha, so funny.|Come on, you laughed!|いや、笑ったじゃん！
+P I didn't get the joke. Can you explain it?|冗談がわからなかった。説明してくれる？|get the joke → ゲッダジョウク|get は「理解する」。素直に聞くと逆に場が和む。|What's so funny? I missed it.|It's a play on words.|言葉遊びなんだよ。
+P You're such a character.|ほんと面白い人だね。|such a → サッチャ|「変わった人」の含みもあるので親しくなってから。|You're so funny.|I'll take that as a compliment.|褒め言葉として受け取るよ。
+W kidding=冗談を言っている;funny=面白い;believe=信じる;joke=冗談;embarrassing=恥ずかしい;laugh=笑う
+S My friend told everyone that I was a famous singer in Japan. Two people asked for a photo with me. I can't even sing!|友達がみんなに、私は日本の有名歌手だと言った。2人に写真を頼まれた。歌えもしないのに！|本当のことは？|歌は歌えない|有名な歌手だ|写真家だ
+
+@23|トラブル・体調不良に対応する|trouble|past
+G 困った時は「何が起きたか（過去形）」→「今の状態（現在形）」→「してほしいこと（Can you...?）」の順で言うと短くても伝わります。
+R I feel sick.|I'm not feeling well.|I'm not feeling well. は誰にでも使える。
+X I was stolen my wallet.|My wallet was stolen.|盗まれた物を主語にする。Someone stole my wallet. でもOK。
+P I lost my passport.|パスポートをなくしました。|lost my → ロスマイ|過去形 lost で。|I can't find my passport.|Where did you last have it?|最後に持っていたのはどこ？
+P Someone stole my wallet.|財布を盗まれました。|stole my → ストウルマイ|主語を someone にすると作りやすい。|My wallet was stolen.|Let's call the police.|警察に電話しましょう。
+P I'm not feeling well.|体調がよくありません。|feeling well → フィーリンウェル|次に症状 I have a headache. などを足す。|I feel sick.|Do you need to see a doctor?|お医者さんに診てもらう？
+P Can you call an ambulance?|救急車を呼んでもらえますか？|call an ambulance → コーラナンビュランス|緊急番号は国で違う。出発前に確認。|We need an ambulance!|They're on their way.|今向かっています。
+P Is there a pharmacy near here?|近くに薬局はありますか？|Is there a → イゼアラ|drugstore でも通じる。|Where's the closest pharmacy?|There's one next to the bank.|銀行の隣にありますよ。
+P I'm allergic to shrimp.|エビのアレルギーがあります。|allergic to → アラージックトゥ|allergic の発音注意。ア「ラ」ージック。|I can't eat shrimp. I have an allergy.|I'll tell the kitchen.|厨房に伝えます。
+P I think there's a mistake on the bill.|お会計に間違いがあると思います。|mistake on → ミステイコン|I think で始めると角が立たない。|This doesn't look right.|Let me take a look.|確認しますね。
+P I missed my train. What should I do?|電車に乗り遅れました。どうしたらいいですか？|missed my → ミスマイ|miss は「逃す」。|When is the next one?|The next one leaves in an hour.|次は1時間後に出ます。
+W lose=なくす;steal=盗む;pharmacy=薬局;allergic=アレルギーのある;police=警察;headache=頭痛
+S Take one of these after every meal for three days. Don't drink alcohol. If you still feel bad on Friday, come back and see me.|これを毎食後1錠、3日間飲んでください。お酒は飲まないで。金曜もまだ悪ければまた来てください。|薬はいつ飲む？|毎食後|寝る前|朝だけ
+
+@24|レストランでの食事と会話を楽しむ|restaurant|countable
+G 少しの量は a little（不可算）/ a few（可算）、「もう少し」は some more。誘う・勧める文では疑問文でも some を使います（Do you want some?）。
+R Want some?|Would you like some?|some は「どうぞ」という気持ちを含む。
+X I'm full by now, no need.|I'm full, but thank you.|断るときは理由＋感謝。No need は冷たく響く。
+P Do you want to share a few dishes?|いくつか頼んでシェアしない？|share a few → シェアラフュー|欧米は1人1皿が多いので一言確認を。|Should we share some dishes?|Good idea. Let's get three.|いいね。3つ頼もう。
+P Have you tried this before?|これ食べたことある？|tried this → チュライディス|勧める前の一言。|Is this your first time having this?|No, what is it?|ううん、これ何？
+P What's in this?|これには何が入っていますか？|What's in this → ワッツィンディス|アレルギーや苦手確認にも。|What's this made of?|It's mostly beans and cheese.|ほとんど豆とチーズだよ。
+P It tastes like something from home.|故郷の料理みたいな味がする。|tastes like → テイスツライク|taste like＋名詞。|It reminds me of food from home.|Really? What's it called in Japan?|本当？日本では何て言うの？
+P I'm full, but it was really good.|お腹いっぱい、でもすごくおいしかった。|full but it → フルバリッ|残すときに添えると丁寧。|I can't eat any more. It was great.|Want to take the rest home?|残りを持ち帰る？
+P Can we get a box for this?|これを持ち帰り用の箱に入れてもらえますか？|get a box → ゲラバックス|アメリカでは普通の習慣。|Can I take this to go?|Sure, I'll bring you one.|はい、お持ちしますね。
+P Let's split the bill.|割り勘にしよう。|split the → スプリッダ|split は「分ける」。|Let's split it.|Okay, that's twenty each.|OK、1人20だね。
+P I could eat this every day.|これ毎日でも食べられる。|could eat → クディート|could は「その気になれば～できる」。|I'm obsessed with this.|You should learn how to make it.|作り方を覚えなよ。
+W share=分け合う;dish=料理・皿;taste=味がする;full=満腹の;split=分割する;rest=残り
+S The soup is made with fish, so don't order that. But the noodles only have vegetables in them. Ask them to make it less spicy.|スープは魚が入っているから頼まないで。でも麺は野菜だけ。辛さ控えめにしてもらってね。|スープを避ける理由は？|魚が入っている|辛すぎる|高い
+
+@25|別の言葉で言い換える|free|relative
+G 単語を忘れたら止まらず説明に切り替えます。型は「It's a thing for -ing」「It's a place where...」「It's like ... but ...」の3つ。
+R It's like a tiny pancake.|It's similar to a small pancake.|like は会話の言い換えで最も便利な語。
+X How to say...|How do you say...?|How to say は疑問文として不完全。do you が必要。
+P It's a thing for opening bottles.|瓶を開けるためのものです。|thing for opening → スィンフォオウプニン|for＋-ing で用途を説明。|You use it to open bottles.|Oh, a bottle opener!|ああ、栓抜きね！
+P It's kind of like a pancake, but salty.|パンケーキに似てるけど、しょっぱい。|kind of like a → カインダライカ|「A みたいだけど B」の型。|It's similar to a pancake, but salty.|That sounds interesting.|面白そうだね。
+P I forgot the word, but it's a kind of fruit.|単語を忘れたけど、果物の一種です。|kind of fruit → カインダフルート|大きな分類から言うと伝わる。|I can't remember the name. It's a fruit.|What color is it?|何色？
+P What I mean is, I want to stay longer.|つまり、もっと長くいたいってこと。|What I mean is → ワライミーニズ|言い直しの合図。|In other words, I don't want to leave.|Oh, I see! Me too.|ああ、なるほど！私も。
+P It's a place where people sing with friends.|友達と歌う場所です。|place where → プレイスウェア|場所の説明は where。|People go there to sing.|You mean karaoke?|カラオケのこと？
+P How can I put this?|なんて言えばいいかな。|put this → プッディス|言いにくいことの前置きにも使う。単語が出ないだけなら How do I say this?|Let me think about how to say it.|Take your time.|ゆっくりでいいよ。
+P Does that make sense?|意味伝わってる？|that make sense → ダッメイクセンス|Do you understand? より丁寧。|Do you know what I mean?|Yeah, totally.|うん、完全に。
+P It's the opposite of quiet.|「静か」の反対です。|opposite of → アポズィッタヴ|反対語で説明する型。|It means not quiet.|Oh, you mean loud!|ああ、うるさいってことね！
+W word=単語;remember=思い出す;similar=似ている;thing=もの・こと;explain=説明する;longer=もっと長く
+S It's a kind of soup with noodles. It has egg and pork on top. Every city in Japan has its own style.|麺の入ったスープの一種。上に卵と豚肉がのっている。日本の各都市に独自のスタイルがある。|説明している食べ物は？|ラーメン|みそ汁|お好み焼き
+
+@26|意見・賛成・やんわり反対|free|modal
+G 断定を避ける語で印象が変わります。might / could（かもしれない）、should（～したほうがいい）、I guess / I feel like（気がする）。had better は強い警告なので避けます。
+R Nah, I don't think so.|I'm not so sure about that.|反対は I'm not sure が安全で便利。
+X You had better try this.|You should try this.|had better は「しないとまずい」と脅しに近い。
+P I totally agree.|完全に同意。|totally agree → トウタリアグリー|I'm agree は誤り。agree は動詞。|You're so right.|I knew you'd understand!|わかってくれると思った！
+P I'm not so sure about that.|それはどうかなあ。|not so sure → ナッソウシュア|反対をやわらかく。|Hmm, I don't know about that.|Why not?|どうして？
+P I see what you mean, but it's expensive.|言いたいことはわかるけど、高いよね。|what you mean → ワッチュミーン|一度受け止めてから反対。|That's true, but it costs a lot.|Yeah, that's a good point.|うん、確かに。
+P It might rain later.|後で雨が降るかもしれない。|might rain → マイレイン|might の後は原形。|Maybe it'll rain later.|Let's take an umbrella, then.|じゃあ傘を持って行こう。
+P You should try it at least once.|一度は試してみるべきだよ。|should try it → シュッチュライイッ|should は「おすすめ」の強さ。|You've got to try it.|Okay, you convinced me.|わかった、その気になったよ。
+P I feel like people are friendlier here.|ここの人の方が親しみやすい気がする。|feel like people → フィーライクピーポー|感想を控えめに言う型。|People seem friendlier here.|Really? Compared to Japan?|本当？日本と比べて？
+P Either is fine with me.|どちらでもいいよ。|Either is → イーザーイズ|3つ以上なら Any of them is fine.|I'm good with either one.|Then let's go with this one.|じゃあこっちにしよう。
+P Personally, I like the small one better.|個人的には小さい方が好き。|Personally → パーソナリー|like A better で「Aの方が好き」。|I prefer the small one.|Me too, it's cuter.|私も、その方がかわいい。
+W agree=同意する;maybe=もしかしたら;either=どちらか;prefer=～の方を好む;point=論点;friendly=親しみやすい
+S I like big cities, but I couldn't live in one. It's too expensive, and nobody says hello. A small town is better for kids.|大都市は好きだけど住めない。高すぎるし、誰も挨拶しない。子どもには小さな町の方がいい。|話し手の意見は？|住むなら小さな町|住むなら大都市|どちらでもよい
+
+@27|旅の計画・もしもの話|sightseeing|conditional
+G 現実的な条件は If＋現在形, will。「もし～だったらなあ」という空想は If＋過去形, would。会話では I'd（＝I would）と短く発音します。
+R If it rains, let's just chill at home.|If it rains, we could stay in.|chill は「のんびりする」。
+X If it will rain, we'll stay home.|If it rains, we'll stay home.|If の中は未来のことでも現在形。
+P If it rains, let's go to a museum.|雨なら美術館に行こう。|If it rains → イフィッレインズ|If の中は現在形。|We can go to a museum if it rains.|Good plan. I hope it's sunny, though.|いい案。でも晴れるといいな。
+P If I had more time, I'd go to the islands.|もっと時間があれば島に行くのに。|I'd go → アイドゴウ|時間がないという現実の裏返し。|I'd love to go to the islands, but I don't have time.|Next time, then!|じゃあ次回だね！
+P Where would you go if you had a month off?|1か月休みがあったらどこに行く？|would you → ウッジュー|夢を聞くと会話が盛り上がる。|What's your dream trip?|I'd travel around South America.|南米を旅して回るかな。
+P How many days do I need there?|そこは何日必要？|days do I → デイズドゥアイ|旅行計画の相談に。|Is one day enough?|Two days is perfect.|2日がちょうどいいよ。
+P Should I book it in advance?|事前に予約したほうがいい？|book it in advance → ブッキッティナドヴァンス|in advance は「事前に」。|Do I need a reservation?|Yeah, it sells out fast.|うん、すぐ売り切れるよ。
+P I wish I could stay longer.|もっと長くいられたらいいのに。|wish I could → ウィッシャイクッド|叶わない願いは wish＋過去形。|I don't want to go home.|You'll just have to come back!|また来るしかないね！
+P What's the weather going to be like tomorrow?|明日の天気はどうなりそう？|going to be like → ガナビーライク|What ... like? で様子を聞く。|Is it going to be nice tomorrow?|Hot and sunny, I think.|暑くて晴れ、だと思う。
+P Let's play it by ear.|その場の流れで決めよう。|play it by ear → プレイイッバイイア|予定を決めすぎない時の表現。|Let's just see how it goes.|Sounds good to me.|いいね。
+W if=もし;island=島;weather=天気;enough=十分な;in advance=事前に;wish=～だったらと願う
+S If you take the early boat, you can see dolphins. The later one is cheaper, but it's usually full of tourists.|早い船に乗ればイルカが見られる。遅い方は安いけど、たいてい観光客でいっぱい。|早い船の利点は？|イルカが見られる|安い|席が広い
+
+@28|友達を誘って一日遊ぶ|invite|future
+G 提案の強さ：Let's（～しよう）＞ We should（～しようよ）＞ We could（～もできるね）＞ How about -ing?（～はどう？）。相手に余地を残すほど誘いは受けてもらいやすくなります。
+R You up for karaoke?|Would you be interested in karaoke?|be up for は「～する気がある」。
+X How about go to the beach?|How about going to the beach?|about は前置詞なので後ろは -ing。
+P Are you up for karaoke tonight?|今夜カラオケどう？|up for → アッフォ|up for＋名詞で「～に乗り気」。|Do you feel like doing karaoke tonight?|I'm a terrible singer, but okay!|歌は下手だけど、いいよ！
+P How about going to the beach?|ビーチに行くのはどう？|How about going → ハウバウゴーイン|about の後は -ing。|Why don't we go to the beach?|Perfect. I'll bring some snacks.|最高。おやつ持ってくね。
+P I'll pick you up at ten.|10時に迎えに行くね。|pick you up → ピッキュアップ|その場で約束するので will。|I'll come get you at ten.|Great, I'll be ready.|了解、準備しておくね。
+P Can I bring a friend?|友達を連れて行ってもいい？|bring a friend → ブリンガフレンド|bring は「相手の所へ持って・連れて行く」。|Is it okay if my friend comes?|The more, the merrier!|多いほど楽しいよ！
+P Something came up, so I can't make it.|急用ができて行けなくなった。|came up → ケイマップ|make it は「都合がつく・間に合う」。|Sorry, I can't come after all.|That's okay. Next time!|大丈夫。また今度！
+P I'm down.|いいね、乗った。|I'm down → アイムダウン|誘いへのカジュアルな OK。「落ち込んでいる」ではない。|Count me in!|Awesome. See you at eight.|最高。じゃあ8時に。
+P I'm having so much fun with you guys.|みんなといてすごく楽しい。|with you guys → ウィズユガイズ|その場で口に出すと距離が縮まる。|This is so much fun!|We should do this every week!|毎週やろうよ！
+P Text me when you get home.|家に着いたら連絡して。|Text me when → テクスミーウェン|when の中は未来でも現在形。|Let me know when you're home.|I will. Good night!|そうする。おやすみ！
+W bring=持って来る;pick up=迎えに行く;ready=準備ができた;make it=都合がつく;home=家に;snack=おやつ
+S We're all going to Leo's house on Saturday. He's cooking, so just bring something to drink. It starts at five, but nobody comes on time.|土曜にみんなでレオの家に行くよ。彼が料理するから飲み物だけ持ってきて。5時開始だけど、誰も時間通りには来ない。|持っていくものは？|飲み物|料理|お皿
+
+@29|深い話・気持ちを伝える|romance|perfect
+G 感情は I feel ...、変化は I've gotten ...、過去との対比は used to ...（昔は～だった）。短い事実＋感情の順で話すと伝わります。
+R I'm gonna miss you.|I'm really going to miss you.|miss は「いなくて寂しい」。別れの定番。
+X I am exciting.|I'm excited.|感情を「感じる」側は -ed、「与える」側は -ing。
+P I used to be really shy.|昔はすごく人見知りだったんだ。|used to → ユーストゥ|used to＋原形で「以前は～だった」。|I was really shy before.|Really? I can't imagine that.|本当？想像できないな。
+P I've gotten better at talking to people.|人と話すのが前より上手くなった。|gotten better → ガトゥンベラ|get better at＋-ing。|Talking to people is easier for me now.|You're doing great.|すごくよくやってるよ。
+P To be honest, I was nervous at first.|正直、最初は緊張してた。|To be honest → トゥビオネスト|honest の h は発音しない。|Honestly, I was a little scared.|I couldn't tell at all!|全然わからなかった！
+P That means a lot to me.|それ、すごく嬉しい。|means a lot → ミーンザラット|心からの感謝に。|I really appreciate that.|I mean it.|本心だよ。
+P I'm going to miss this place.|ここが恋しくなるだろうな。|going to miss → ガナミス|miss＋場所・人。|I don't want to leave this place.|Then you have to come back soon.|じゃあすぐ戻ってこないと。
+P I know how you feel.|気持ち、わかるよ。|how you feel → ハウユフィール|共感の一言。助言より先に。|I've been there too.|Thanks for listening.|聞いてくれてありがとう。
+P What's something you're proud of?|誇りに思っていることは何？|proud of → プラウダヴ|深い話への入口。|What are you most proud of?|Probably my little brother.|たぶん、弟かな。
+P I'm really glad I met you.|あなたに会えて本当によかった。|glad I met you → グラダイメッチュー|別れ際の最高の一言。|I'm so happy we met.|Me too. Don't be a stranger.|私も。これからも連絡してね。
+W shy=内気な;nervous=緊張した;proud=誇りに思う;miss=恋しく思う;glad=嬉しい;honest=正直な
+S When I first came here, I didn't know anybody. I ate alone every day. Then one night a stranger invited me to a party, and everything changed.|来たばかりの頃は知り合いがいなくて、毎日一人で食事していた。ある夜、知らない人がパーティーに誘ってくれて、すべてが変わった。|何がきっかけで変わった？|パーティーに誘われた|引っ越した|仕事が見つかった
+
+@30|総仕上げ：旅先で友達をつくる|intro|question
+G 会話の型は「あいさつ→質問→共感→自分の話→質問→次の約束」。完璧な文より、止まらずに返すことを優先します。
+R So, what's your story?|I'd love to hear about you.|What's your story? は「どんな人なの？」と聞く気さくな表現。
+X I'm boring.|I'm bored.|I'm boring は「私はつまらない人間だ」という意味になる。
+P Hey, how's it going?|やあ、調子どう？|how's it going → ハウズィッゴウイン|How are you? より気軽。深刻に答えなくてOK。|What's up?|Pretty good. You?|いい感じ。そっちは？
+P Sorry to bother you, but are you from around here?|すみません、この辺の方ですか？|bother you → バザユ|知らない人への声かけの型。|Excuse me, do you live around here?|Yeah, born and raised.|うん、生まれも育ちもね。
+P I've been learning English for a month.|1か月英語を勉強しています。|been learning → ビンラーニン|続いている努力は have been -ing。|I started learning English a month ago.|A month? That's impressive!|1か月？すごいね！
+P Anyway, what were you saying?|それはさておき、何て言ってたっけ？|were you saying → ワユセイン|話を相手に戻せる大人の一言。|Sorry, go on.|Oh, I was talking about my trip.|ああ、旅行の話をしてたんだ。
+P That reminds me of something funny.|それで面白いことを思い出した。|reminds me of → リマインズミーアヴ|自分の話を始める橋渡し。|Speaking of that, I have a funny story.|What is it? Tell me!|何？教えて！
+P By the way, I didn't get your name.|ところで、お名前を聞いていませんでした。|get your → ゲッチュア|話が弾んだ後に名前を聞く自然な方法。|Sorry, what was your name again?|Oh, I'm Alex!|あ、アレックスだよ！
+P I'd love to hang out again before I leave.|帰る前にまた遊びたいな。|hang out again → ヘンガウラゲン|play は子どもの「遊ぶ」。大人は hang out。|Let's meet up again before I go.|How about Friday?|金曜はどう？
+P Thanks for everything. See you in Japan!|いろいろありがとう。日本でまた会おう！|Thanks for everything → サンクスフォエヴリスィン|別れを次の約束に変える。|Thank you so much. Come visit me in Japan!|See you there, my friend!|日本で会おう、友よ！
+W hang out=一緒に過ごす;remind=思い出させる;bother=邪魔をする;anyway=ともかく;impressive=見事な;leave=去る
+S So I sat next to this woman on the bus, and we started talking about food. It turned out she owns a restaurant here. She invited me to dinner tomorrow!|バスで隣に座った女性と食べ物の話を始めた。なんと彼女はここでレストランを経営していて、明日の夕食に誘ってくれた！|女性の仕事は？|レストラン経営|バスの運転手|ツアーガイド
