@@ -133,3 +133,37 @@ test('配信ファイルがすべてオフライン用の一覧に入ってい�
   for (const f of list) assert.ok(f === './' || fs.existsSync(new URL('../app/' + f, import.meta.url)), f);
 });
 void store;
+
+test('読み上げ：鳴らない声を避け、声が見つからなくても標準の声で読む', async () => {
+  const spoken = [], events = [];
+  const V = (name, lang, mute) => ({ name, lang, voiceURI: name, mute });
+  let list = [V('Tingting (Premium)', 'zh-CN', true), V('Tingting', 'zh-CN'), V('Samantha', 'en-US')];
+  globalThis.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
+  globalThis.speechSynthesis = { speaking: false, pending: false, getVoices: () => list, cancel() {},
+    speak(u) { spoken.push(u.voice?.name || 'default:' + u.lang); if (u.voice?.mute || globalThis.__mute) return; setTimeout(() => { u.onstart?.(); setTimeout(() => u.onend?.(), 5); }, 5); } };
+  globalThis.dispatchEvent = e => events.push(e.type); globalThis.CustomEvent = class { constructor(t, o) { this.type = t; this.detail = o?.detail; } };
+  const A = await import('../app/js/audio.js?tts');
+  // 1回目：高品質版は鳴らない → 声の指定を外して言い直す
+  assert.equal(await A.speak('你好', 'zh'), true);
+  assert.deepEqual(spoken, ['Tingting (Premium)', 'default:zh-CN']);
+  // 2回目からは鳴らない声を使わない
+  spoken.length = 0; assert.equal(await A.speak('你好', 'zh'), true);
+  assert.deepEqual(spoken, ['Tingting']);
+  // 中国本土の声が一覧にない：読み上げを止めず、標準の声で読む
+  list = [V('Sinji', 'zh-HK'), V('Samantha', 'en-US')]; spoken.length = 0;
+  assert.equal(await A.speak('你好', 'zh'), true);
+  assert.deepEqual(spoken, ['default:zh-CN']); assert.ok(events.includes('novoice'));
+  // まったく鳴らない：知らせる
+  globalThis.__mute = true; assert.equal(await A.speak('你好', 'zh'), false); assert.ok(events.includes('ttsfail'));
+  delete globalThis.__mute;
+});
+
+test('読み上げ：始まらずにすぐ終わったら、鳴っていないものとして扱う', async () => {
+  const events = [];
+  globalThis.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
+  globalThis.speechSynthesis = { speaking: false, pending: false, getVoices: () => [], cancel() {}, speak(u) { setTimeout(() => u.onend?.(), 2); } };
+  globalThis.dispatchEvent = e => events.push(e.type); globalThis.CustomEvent = class { constructor(t) { this.type = t; } };
+  const A = await import('../app/js/audio.js?silent');
+  assert.equal(await A.speak('你好', 'zh'), false);
+  assert.ok(events.includes('ttsfail'));
+});

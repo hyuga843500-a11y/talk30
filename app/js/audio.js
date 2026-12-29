@@ -10,26 +10,51 @@ export function voices(lang) {
 }
 const NOVELTY = /Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Ralph|Kathy|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley/i;
 const score = v => (/premium|プレミアム/i.test(v.name) ? 8 : 0) + (/enhanced|拡張|natural/i.test(v.name) ? 6 : 0) + (/Samantha|Ava|Evan|Allison|Tingting|Ting-Ting|婷婷|Lili|Yue|Google/i.test(v.name) ? 3 : 0) + (/en-us/i.test(v.lang.replace('_', '-')) ? 1 : 0);
-export const voiceFor = lang => { const v = voices(lang); return v.find(x => x.voiceURI === S.settings.voice[lang]) || v[0]; };
+// 一覧にあっても鳴らない声（未ダウンロードの高品質版など）は、この起動中は使わない
+const bad = new Set();
+export const voiceFor = lang => { const v = voices(lang).filter(x => !bad.has(x.voiceURI)); return v.find(x => x.voiceURI === S.settings.voice[lang]) || v[0]; };
 
-let cur = null, seq = 0; const warned = {};
-export function stop() { seq++; const c = cur; cur = null; synth?.cancel(); c?.(false); }
+let cur = null, seq = 0, live = null; const warned = {}, note = (k, lang) => { if (!warned[k + lang]) { warned[k + lang] = 1; globalThis.dispatchEvent?.(new CustomEvent(k, { detail: lang })); } };
+export function stop() { seq++; live = null; const c = cur; cur = null; if (synth?.speaking || synth?.pending) synth.cancel(); c?.(false); }
+// iPhoneは画面に触れた直後でないと読み上げを始めない。最初のタッチで無音の読み上げをして許可を得る
+let unlocked = false;
+export function unlock() { if (unlocked || !ttsOK()) return; unlocked = true; const u = new SpeechSynthesisUtterance(' '); u.volume = 0; synth.speak(u); }
+for (const ev of ['pointerdown', 'touchend', 'keydown']) globalThis.addEventListener?.(ev, unlock, { capture: true, passive: true });
+
 export function speak(text, lang, rate) {
   if (!ttsOK()) return Promise.resolve(false);
+  const busy = synth.speaking || synth.pending;
   stop();
-  if (synth.getVoices().length && !voiceFor(lang)) { if (!warned[lang]) { warned[lang] = 1; globalThis.dispatchEvent?.(new CustomEvent('novoice', { detail: lang })); } return Promise.resolve(false); }
+  // 声が見つからなくても止めない（端末の標準の声で読ませる）
+  if (synth.getVoices().length && !voiceFor(lang)) note('novoice', lang);
   const my = ++seq;
   return new Promise(resolve => {
-    const u = new SpeechSynthesisUtterance(text), v = voiceFor(lang);
-    u.lang = v?.lang || TAG[lang]; if (v) u.voice = v;
-    u.rate = rate ?? S.settings.rate[lang];
-    let t; const end = ok => { clearTimeout(t); if (cur === end) cur = null; globalThis.__utt = null; resolve(ok); };
-    u.onend = () => end(true); u.onerror = () => end(false);
-    cur = end; globalThis.__utt = u; // 参照を保持しないとiOSでonendが来ないことがある
-    // onendが来ない端末向けの保険
-    const est = (lang === 'zh' ? [...text].length * 330 : text.length * 85) / u.rate + 4000;
-    t = setTimeout(() => end(true), est);
-    setTimeout(() => { if (my === seq) synth.speak(u); else end(false); }, 40); // cancel直後のspeakは無視されることがある
+    let t, w;
+    const end = ok => { clearTimeout(t); clearTimeout(w); if (cur === end) cur = null; live = null; globalThis.__utt = null; resolve(ok); };
+    const go = (voice, tried) => {
+      if (my !== seq) return end(false);
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = voice?.lang || TAG[lang]; if (voice) u.voice = voice;
+      u.rate = rate ?? S.settings.rate[lang];
+      let started = false;
+      u.onstart = () => { started = true; if (tried) bad.add(tried.voiceURI); };
+      const t1 = Date.now();
+      // 始まらずにすぐ終わる＝実際には鳴っていない（声が使えない端末で起きる）
+      u.onend = () => { if (live !== u) return; if (started || Date.now() - t1 > 400) end(true); else if (voice) again(voice); else { note('ttsfail', lang); end(false); } };
+      u.onerror = e => { if (live !== u) return; if (!started && voice) again(voice); else end(false); };
+      live = u; globalThis.__utt = u; // 参照を保持しないとiOSでonendが来ないことがある
+      clearTimeout(t); clearTimeout(w);
+      // onendが来ない端末向けの保険
+      t = setTimeout(() => live === u && end(true), (lang === 'zh' ? [...text].length * 330 : text.length * 85) / u.rate + 5000);
+      // 始まらないとき：声の指定を外して言い直す。それでもだめなら知らせる
+      w = setTimeout(() => { if (live !== u || started) return; if (voice) again(voice); else { note('ttsfail', lang); end(false); } }, voice ? 1500 : 3000);
+      synth.speak(u);
+    };
+    const again = voice => { live = null; synth.cancel(); setTimeout(() => go(null, voice), 60); };
+    cur = end;
+    const v = voiceFor(lang);
+    // 止めた直後のspeakは無視されることがあるので、そのときだけ少し待つ。それ以外はタッチの直後にそのまま読む
+    if (busy) setTimeout(() => go(v), 60); else go(v);
   });
 }
 const session = type => { try { if (navigator.audioSession) navigator.audioSession.type = type; } catch { /* 未対応 */ } };

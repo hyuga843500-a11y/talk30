@@ -172,6 +172,7 @@ export function toast(t) { const e = h('div.toast', { role: 'status' }, t); docu
   } catch (e) { $('#view').replaceChildren(h('div.card', {}, h('h2', {}, '起動できませんでした'), h('p', {}, e.message), h('p.note', {}, 'プライベートブラウズでは記録を保存できません。通常のSafariで開いてください。'))); console.error(e); }
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').then(r => r.addEventListener('updatefound', () => { const w = r.installing; w?.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) toast('新しい版を準備しました。次に開いたときに切り替わります。'); }); })).catch(() => {});
   document.addEventListener('visibilitychange', () => { if (document.hidden) store.flush(); else if (S.start && S.plan?.date !== jstDate() && !document.body.classList.contains('in-session')) draw(); });
-  addEventListener('novoice', e => toast(`この端末に${LANG[e.detail]}の声が見つかりません。「設定」→「音声」の案内を見て追加してください。`));
+  addEventListener('novoice', e => toast(`この端末に${LANG[e.detail]}の声が見つからないため、標準の声で読みます。「設定」→「音声」の案内で声を追加できます。`));
+  addEventListener('ttsfail', e => toast(`${LANG[e.detail]}の読み上げが始まりません。消音の解除と音量を確かめ、アプリを閉じて開き直してください。`));
   addEventListener('pagehide', () => store.flush());
 })();
